@@ -1,0 +1,9 @@
+Metric,Value
+BLEU,18.00%
+ROUGE-1,10.34%
+ROUGE-2,7.14%
+ROUGE-L,10.34%
+BERTScore F1,84.77%
+Faithfulness Score,0.17
+QA Consistency,0.00% consistent
+NER-Based Hallucination,0.00% non-hallucinated

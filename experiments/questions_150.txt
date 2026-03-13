@@ -1,0 +1,902 @@
+[
+  {
+    "id": "57334124d058e614000b57dd",
+    "question": "Which which kingdoms did the taifas establish diplomatic relations?",
+    "reference_answer": "the Christian kingdoms of the north",
+    "context": "The governors of the taifas each proclaimed themselves Emir of their provinces and established diplomatic relations with the Christian kingdoms of the north. Most of Portugal fell into the hands of the Taifa of Badajoz of the Aftasid Dynasty, and after a short spell of an ephemeral Taifa of Lisbon in 1022, fell under the dominion of the Taifa of Seville of the Abbadids poets. The Taifa period ended with the conquest of the Almoravids who came from Morocco in 1086 winning a decisive victory at the Battle of Sagrajas, followed a century later in 1147, after the second period of Taifa, by the Almohads, also from Marrakesh."
+  },
+  {
+    "id": "56e7845837bdd419002c4081",
+    "question": "When was Nanjing extended?",
+    "reference_answer": "211 AD",
+    "context": "Nanjing first became a state capital in 229 AD, when the state of Eastern Wu founded by Sun Quan during the Three Kingdoms period relocated its capital to Jianye (建業), the city extended on the basis of Jinling Yi in 211 AD. Although conquered by the Western Jin dynasty in 280, Nanjing and its neighbouring areas had been well cultivated and developed into one of the commercial, cultural and political centers of China during the rule of East Wu. This city would soon play a vital role in the following centuries."
+  },
+  {
+    "id": "56cef300aab44d1400b88d02",
+    "question": "In what district of Manhattan were the Occupy Wall Street protests?",
+    "reference_answer": "Financial District",
+    "context": "The Occupy Wall Street protests in Zuccotti Park in the Financial District of Lower Manhattan began on September 17, 2011, receiving global attention and spawning the Occupy movement against social and economic inequality worldwide."
+  },
+  {
+    "id": "5725f659ec44d21400f3d793",
+    "question": "Illyrian pirates caused two wars in the Balkans with what Empire?",
+    "reference_answer": "Roman",
+    "context": "Roman entanglement in the Balkans began when Illyrian piratical raids on Roman merchants led to invasions of Illyria (the First and, Second Illyrian Wars). Tension between Macedon and Rome increased when the young king of Macedon, Philip V harbored one of the chief pirates, Demetrius of Pharos (a former client of Rome). As a result, in an attempt to reduce Roman influence in the Balkans, Philip allied himself with Carthage after Hannibal had dealt the Romans a massive defeat at the Battle of Cannae (216 BC) during the Second Punic War. Forcing the Romans to fight on another front when they were at a nadir of manpower gained Philip the lasting enmity of the Romans; the only real result from the somewhat insubstantial First Macedonian War (215–202 BC)."
+  },
+  {
+    "id": "57100090b654c5140001f72b",
+    "question": "How many people were killed in the largest mass execution in US history?",
+    "reference_answer": "38",
+    "context": "The largest single execution in United States history was the hanging of 38 American Indians convicted of murder and rape during the Dakota War of 1862. They were executed simultaneously on December 26, 1862, in Mankato, Minnesota. A single blow from an axe cut the rope that held the large four-sided platform, and the prisoners (except for one whose rope had broken and who had to be re-hanged) fell to their deaths. The second-largest mass execution was also a hanging: the execution of 13 African-American soldiers for taking part in the Houston Riot of 1917. The largest non-military mass execution occurred in one of the original thirteen colonies in 1723, when 26 convicted pirates were hanged in Newport, Rhode Island by order of the Admiralty Court."
+  },
+  {
+    "id": "570da1ea16d0071400510c24",
+    "question": "A mobile weapons system is likely to pop up where?",
+    "reference_answer": "places where it is not expected",
+    "context": "Most modern air defence systems are fairly mobile. Even the larger systems tend to be mounted on trailers and are designed to be fairly quickly broken down or set up. In the past, this was not always the case. Early missile systems were cumbersome and required much infrastructure; many could not be moved at all. With the diversification of air defence there has been much more emphasis on mobility. Most modern systems are usually either self-propelled (i.e. guns or missiles are mounted on a truck or tracked chassis) or easily towed. Even systems that consist of many components (transporter/erector/launchers, radars, command posts etc.) benefit from being mounted on a fleet of vehicles. In general, a fixed system can be identified, attacked and destroyed whereas a mobile system can show up in places where it is not expected. Soviet systems especially concentrate on mobility, after the lessons learnt in the Vietnam war between the USA and Vietnam. For more information on this part of the conflict, see SA-2 Guideline."
+  },
+  {
+    "id": "56f8c1a09b226e1400dd0f3f",
+    "question": "Who had abbeys in the Savor and one in the center of Interlaken?",
+    "reference_answer": "the Augustinians",
+    "context": "In the 19th century, the monasteries built in the high Alps during the medieval period to shelter travelers and as places of pilgrimage, became tourist destinations. The Benedictines had built monasteries in Lucerne, Switzerland, and Oberammergau; the Cistercians in the Tyrol and at Lake Constance; and the Augustinians had abbeys in the Savoy and one in the center of Interlaken, Switzerland. The Great St Bernard Hospice, built in the 9th or 10th centuries, at the summit of the Great Saint Bernard Pass was shelter for travelers and place for pilgrims since its inception; by the 19th century it became a tourist attraction with notable visitors such as author Charles Dickens and mountaineer Edward Whymper."
+  },
+  {
+    "id": "56e3bb5d39bdeb14003478d5",
+    "question": "What are the names of the two separate Estonian languages?",
+    "reference_answer": "North and South Estonian languages",
+    "context": "The two different historical Estonian languages (sometimes considered dialects), the North and South Estonian languages, are based on the ancestors of modern Estonians' migration into the territory of Estonia in at least two different waves, both groups speaking considerably different Finnic vernaculars. Modern standard Estonian has evolved on the basis of the dialects of Northern Estonia."
+  },
+  {
+    "id": "572fac0904bcaa1900d76bb3",
+    "question": "What caused Latin America's right-wing authorities to support coup o'etats?",
+    "reference_answer": "in the 1970s, leftists acquired a significant political influence",
+    "context": "In Latin America in the 1970s, leftists acquired a significant political influence which prompted the right-wing, ecclesiastical authorities and a large portion of the individual country's upper class to support coup d'états to avoid what they perceived as a communist threat. This was further fueled by Cuban and United States intervention which led to a political polarization. Most South American countries were in some periods ruled by military dictatorships that were supported by the United States of America. In the 1970s, the regimes of the Southern Cone collaborated in Operation Condor killing many leftist dissidents, including some urban guerrillas. However, by the early 1990s all countries had restored their democracies."
+  },
+  {
+    "id": "56e031357aa994140058e339",
+    "question": "What hemisphere of stars did Edmond Halley want to study with the telescope?",
+    "reference_answer": "Southern",
+    "context": "On leaving the University of Oxford, in 1676, Edmond Halley visited Saint Helena and set up an astronomical observatory with a 7.3-metre-long (24 ft) aerial telescope with the intention of studying stars from the Southern Hemisphere. The site of this telescope is near Saint Mathew's Church in Hutt's Gate, in the Longwood district. The 680-metre (2,230 ft) high hill there is named for him and is called Halley's Mount."
+  },
+  {
+    "id": "57309019396df919000961af",
+    "question": "When did approach lighting come into use?",
+    "reference_answer": "1930s",
+    "context": "The first lighting used on an airport was during the latter part of the 1920s; in the 1930s approach lighting came into use. These indicated the proper direction and angle of descent. The colours and flash intervals of these lights became standardized under the International Civil Aviation Organization (ICAO). In the 1940s, the slope-line approach system was introduced. This consisted of two rows of lights that formed a funnel indicating an aircraft's position on the glideslope. Additional lights indicated incorrect altitude and direction."
+  },
+  {
+    "id": "572802612ca10214002d9b5e",
+    "question": "Why was the Greater London Council established?",
+    "reference_answer": "the growth of the urban area",
+    "context": "Primarily starting in the mid-1960s, London became a centre for the worldwide youth culture, exemplified by the Swinging London subculture associated with the King's Road, Chelsea and Carnaby Street. The role of trendsetter was revived during the punk era. In 1965 London's political boundaries were expanded to take into account the growth of the urban area and a new Greater London Council was created. During The Troubles in Northern Ireland, London was subjected to bombing attacks by the Provisional IRA. Racial inequality was highlighted by the 1981 Brixton riot."
+  },
+  {
+    "id": "56cfe67b234ae51400d9c035",
+    "question": "In what year did Frank Shuman patent his solar engine?",
+    "reference_answer": "1912",
+    "context": "In 1897, Frank Shuman, a U.S. inventor, engineer and solar energy pioneer built a small demonstration solar engine that worked by reflecting solar energy onto square boxes filled with ether, which has a lower boiling point than water, and were fitted internally with black pipes which in turn powered a steam engine. In 1908 Shuman formed the Sun Power Company with the intent of building larger solar power plants. He, along with his technical advisor A.S.E. Ackermann and British physicist Sir Charles Vernon Boys, developed an improved system using mirrors to reflect solar energy upon collector boxes, increasing heating capacity to the extent that water could now be used instead of ether. Shuman then constructed a full-scale steam engine powered by low-pressure water, enabling him to patent the entire solar engine system by 1912."
+  },
+  {
+    "id": "56ce330daab44d1400b88556",
+    "question": "Who gathered impressions of To Kill a Mockingbird from other authors and famous people?",
+    "reference_answer": "Mary McDonough Murphy",
+    "context": "Reaction to the novel varied widely upon publication. Literary analysis of it is sparse, considering the number of copies sold and its widespread use in education. Author Mary McDonough Murphy, who collected individual impressions of To Kill a Mockingbird by several authors and public figures, calls the book, \"an astonishing phenomenon\". In 2006, British librarians ranked the book ahead of the Bible as one \"every adult should read before they die\". It was adapted into an Oscar-winning film in 1962 by director Robert Mulligan, with a screenplay by Horton Foote. Since 1990, a play based on the novel has been performed annually in Harper Lee's hometown of Monroeville, Alabama."
+  },
+  {
+    "id": "56e11911e3433e1400422bd4",
+    "question": "What frequency bands does Compass-M1 transmit in?",
+    "reference_answer": "E2, E5B, and E6",
+    "context": "Compass-M1 transmits in 3 bands: E2, E5B, and E6. In each frequency band two coherent sub-signals have been detected with a phase shift of 90 degrees (in quadrature). These signal components are further referred to as \"I\" and \"Q\". The \"I\" components have shorter codes and are likely to be intended for the open service. The \"Q\" components have much longer codes, are more interference resistive, and are probably intended for the restricted service. IQ modulation has been the method in both wired and wireless digital modulation since morsetting carrier signal 100 years ago."
+  },
+  {
+    "id": "570c602dfed7b91900d45955",
+    "question": "Who was the Count of Mortain?",
+    "reference_answer": "John",
+    "context": "For the remaining years of Richard's reign, John supported his brother on the continent, apparently loyally. Richard's policy on the continent was to attempt to regain through steady, limited campaigns the castles he had lost to Philip II whilst on crusade. He allied himself with the leaders of Flanders, Boulogne and the Holy Roman Empire to apply pressure on Philip from Germany. In 1195 John successfully conducted a sudden attack and siege of Évreux castle, and subsequently managed the defences of Normandy against Philip. The following year, John seized the town of Gamaches and led a raiding party within 50 miles (80 km) of Paris, capturing the Bishop of Beauvais. In return for this service, Richard withdrew his malevolentia (ill-will) towards John, restored him to the county of Gloucestershire and made him again the Count of Mortain."
+  },
+  {
+    "id": "570defaa0b85d914000d7c11",
+    "question": "Which cortex is commonly associated with the coordination of thoughts and behavior?",
+    "reference_answer": "prefrontal cortex",
+    "context": "Adolescence is also a time for rapid cognitive development. Piaget describes adolescence as the stage of life in which the individual's thoughts start taking more of an abstract form and the egocentric thoughts decrease. This allows the individual to think and reason in a wider perspective. A combination of behavioural and fMRI studies have demonstrated development of executive functions, that is, cognitive skills that enable the control and coordination of thoughts and behaviour, which are generally associated with the prefrontal cortex. The thoughts, ideas and concepts developed at this period of life greatly influence one's future life, playing a major role in character and personality formation."
+  },
+  {
+    "id": "572b42f9be1ee31400cb82d2",
+    "question": "Who developed pragmatism?",
+    "reference_answer": "Charles Sanders Peirce and William James",
+    "context": "In the late 19th and early 20th century several forms of pragmatic philosophy arose. The ideas of pragmatism, in its various forms, developed mainly from discussions between Charles Sanders Peirce and William James when both men were at Harvard in the 1870s. James popularized the term \"pragmatism\", giving Peirce full credit for its patrimony, but Peirce later demurred from the tangents that the movement was taking, and redubbed what he regarded as the original idea with the name of \"pragmaticism\". Along with its pragmatic theory of truth, this perspective integrates the basic insights of empirical (experience-based) and rational (concept-based) thinking."
+  },
+  {
+    "id": "57311e4ca5e9cc1400cdbc40",
+    "question": "In pcLEDs method, a fraction of what light is used?",
+    "reference_answer": "blue",
+    "context": "This method involves coating LEDs of one color (mostly blue LEDs made of InGaN) with phosphors of different colors to form white light; the resultant LEDs are called phosphor-based or phosphor-converted white LEDs (pcLEDs). A fraction of the blue light undergoes the Stokes shift being transformed from shorter wavelengths to longer. Depending on the color of the original LED, phosphors of different colors can be employed. If several phosphor layers of distinct colors are applied, the emitted spectrum is broadened, effectively raising the color rendering index (CRI) value of a given LED."
+  },
+  {
+    "id": "56cfee38234ae51400d9c0ef",
+    "question": "Half the population of Jews live in what borough of New York City?",
+    "reference_answer": "Brooklyn",
+    "context": "Christianity (59%), particularly Catholicism (33%), was the most prevalently practiced religion in New York as of 2014, followed by Judaism, with approximately 1.1 million Jews in New York City, over half living in Brooklyn. Islam ranks third in New York City, with official estimates ranging between 600,000 and 1,000,000 observers and including 10% of the city's public schoolchildren, followed by Hinduism, Buddhism, and a variety of other religions, as well as atheism. In 2014, 24% self-identified with no organized religious affiliation."
+  },
+  {
+    "id": "572f9ceab2c2fd1400568257",
+    "question": "What are Stromatolites?",
+    "reference_answer": "bacterial fossils",
+    "context": "The ancestors of modern bacteria were unicellular microorganisms that were the first forms of life to appear on Earth, about 4 billion years ago. For about 3 billion years, most organisms were microscopic, and bacteria and archaea were the dominant forms of life. In 2008, fossils of macroorganisms were discovered and named as the Francevillian biota. Although bacterial fossils exist, such as stromatolites, their lack of distinctive morphology prevents them from being used to examine the history of bacterial evolution, or to date the time of origin of a particular bacterial species. However, gene sequences can be used to reconstruct the bacterial phylogeny, and these studies indicate that bacteria diverged first from the archaeal/eukaryotic lineage. Bacteria were also involved in the second great evolutionary divergence, that of the archaea and eukaryotes. Here, eukaryotes resulted from the entering of ancient bacteria into endosymbiotic associations with the ancestors of eukaryotic cells, which were themselves possibly related to the Archaea. This involved the engulfment by proto-eukaryotic cells of alphaproteobacterial symbionts to form either mitochondria or hydrogenosomes, which are still found in all known Eukarya (sometimes in highly reduced form, e.g. in ancient \"amitochondrial\" protozoa). Later on, some eukaryotes that already contained mitochondria also engulfed cyanobacterial-like organisms. This led to the formation of chloroplasts in algae and plants. There are also some algae that originated from even later endosymbiotic events. Here, eukaryotes engulfed a eukaryotic algae that developed into a \"second-generation\" plastid. This is known as secondary endosymbiosis."
+  },
+  {
+    "id": "570aa92f6d058f1900183030",
+    "question": "What epidemic did the FAA have to handle in the 1960s?",
+    "reference_answer": "hijacking",
+    "context": "The FAA gradually assumed additional functions. The hijacking epidemic of the 1960s had already brought the agency into the field of civil aviation security. In response to the hijackings on September 11, 2001, this responsibility is now primarily taken by the Department of Homeland Security. The FAA became more involved with the environmental aspects of aviation in 1968 when it received the power to set aircraft noise standards. Legislation in 1970 gave the agency management of a new airport aid program and certain added responsibilities for airport safety. During the 1960s and 1970s, the FAA also started to regulate high altitude (over 500 feet) kite and balloon flying."
+  },
+  {
+    "id": "5733b699d058e614000b611b",
+    "question": "What amount of the graduate student body at Notre Dame live on the campus?",
+    "reference_answer": "20%",
+    "context": "About 80% of undergraduates and 20% of graduate students live on campus. The majority of the graduate students on campus live in one of four graduate housing complexes on campus, while all on-campus undergraduates live in one of the 29 residence halls. Because of the religious affiliation of the university, all residence halls are single-sex, with 15 male dorms and 14 female dorms. The university maintains a visiting policy (known as parietal hours) for those students who live in dormitories, specifying times when members of the opposite sex are allowed to visit other students' dorm rooms; however, all residence halls have 24-hour social spaces for students regardless of gender. Many residence halls have at least one nun and/or priest as a resident. There are no traditional social fraternities or sororities at the university, but a majority of students live in the same residence hall for all four years. Some intramural sports are based on residence hall teams, where the university offers the only non-military academy program of full-contact intramural American football. At the end of the intramural season, the championship game is played on the field in Notre Dame Stadium."
+  },
+  {
+    "id": "572f896da23a5019007fc70d",
+    "question": "Who was first to invade Manchuria?",
+    "reference_answer": "Japan",
+    "context": "A series of international crises strained the League to its limits, the earliest being the invasion of Manchuria by Japan and the Abyssinian crisis of 1935/36 in which Italy invaded Abyssinia, one of the only free African nations at that time. The League tried to enforce economic sanctions upon Italy, but to no avail. The incident highlighted French and British weakness, exemplified by their reluctance to alienate Italy and lose her as their ally. The limited actions taken by the Western powers pushed Mussolini's Italy towards alliance with Hitler's Germany anyway. The Abyssinian war showed Hitler how weak the League was and encouraged the remilitarization of the Rhineland in flagrant disregard of the Treaty of Versailles. This was the first in a series of provocative acts culminating in the invasion of Poland in September 1939 and the beginning of the Second World War."
+  },
+  {
+    "id": "5727ca7a2ca10214002d9656",
+    "question": "How many routes to Canada does Detroit have?",
+    "reference_answer": "four",
+    "context": "Detroit has four border crossings: the Ambassador Bridge and the Detroit–Windsor Tunnel provide motor vehicle thoroughfares, with the Michigan Central Railway Tunnel providing railroad access to and from Canada. The fourth border crossing is the Detroit–Windsor Truck Ferry, located near the Windsor Salt Mine and Zug Island. Near Zug Island, the southwest part of the city was developed over a 1,500-acre (610 ha) salt mine that is 1,100 feet (340 m) below the surface. The Detroit Salt Company mine has over 100 miles (160 km) of roads within."
+  },
+  {
+    "id": "570d1ef7fed7b91900d45c2b",
+    "question": "Who admitted that Apple was late to the party with writable CD technology?",
+    "reference_answer": "Steve Jobs",
+    "context": "In early 2001, Apple began shipping computers with CD-RW drives and emphasized the Mac's ability to play DVDs by including DVD-ROM and DVD-RAM drives as standard. Steve Jobs admitted that Apple had been \"late to the party\" on writable CD technology, but felt that Macs could become a \"digital hub\" that linked and enabled an \"emerging digital lifestyle\". Apple would later introduce an update to its iTunes music player software that enabled it to burn CDs, along with a controversial \"Rip, Mix, Burn\" advertising campaign that some felt encouraged media piracy. This accompanied the release of the iPod, Apple's first successful handheld device. Apple continued to launch products, such as the unsuccessful Power Mac G4 Cube, the education-oriented eMac, and the titanium (and later aluminium) PowerBook G4 laptop for professionals."
+  },
+  {
+    "id": "57281c7f4b864d19001644ae",
+    "question": "What caused most of the missionaries to leave the country?",
+    "reference_answer": "when fighting broke out between rebel and government forces",
+    "context": "There are many missionary groups operating in the country, including Lutherans, Baptists, Catholics, Grace Brethren, and Jehovah's Witnesses. While these missionaries are predominantly from the United States, France, Italy, and Spain, many are also from Nigeria, the Democratic Republic of the Congo, and other African countries. Large numbers of missionaries left the country when fighting broke out between rebel and government forces in 2002–3, but many of them have now returned to continue their work."
+  },
+  {
+    "id": "57305bb7069b5314008320b4",
+    "question": "How would you convey that something is \"presently of importance\" in Swedish?",
+    "reference_answer": "aktuell",
+    "context": "Generally, the greater the contact and exchange that have existed between two languages, or between those languages and a third one, the greater is the ratio of metaphrase to paraphrase that may be used in translating among them. However, due to shifts in ecological niches of words, a common etymology is sometimes misleading as a guide to current meaning in one or the other language. For example, the English actual should not be confused with the cognate French actuel (\"present\", \"current\"), the Polish aktualny (\"present\", \"current,\" \"topical,\" \"timely,\" \"feasible\"), the Swedish aktuell (\"topical\", \"presently of importance\"), the Russian актуальный (\"urgent\", \"topical\") or the Dutch actueel."
+  },
+  {
+    "id": "5725deea271a42140099d2c5",
+    "question": "Where is the Museo de Guacho y de la Moneda located?",
+    "reference_answer": "the Centro",
+    "context": "There are also other types of museums in the city. The Museo del Gaucho y de la Moneda, located in the Centro, has distinctive displays of the historical culture of Uruguay's gauchos, their horse gear, silver work and mate (tea), gourds, and bombillas (drinking straws) in odd designs. The Museo Naval, is located on the eastern waterfront in Buceo and offers exhibits depicting the maritime history of Uruguay. The Museo del Automóvil, belonging to the Automobile Club of Uruguay, has a rich collection of vintage cars which includes a 1910 Hupmobile. The Museo y Parque Fernando García in Carrasco, a transport and automobile museum, includes old horse carriages and some early automobiles. The Castillo Pittamiglio, with an unusual façade, highlights the eccentric legacy of Humberto Pittamiglio, local alchemist and architect."
+  },
+  {
+    "id": "56cf5e35aab44d1400b89149",
+    "question": "What instruments did Chopin's father play?",
+    "reference_answer": "flute and violin",
+    "context": "In October 1810, six months after Fryderyk's birth, the family moved to Warsaw, where his father acquired a post teaching French at the Warsaw Lyceum, then housed in the Saxon Palace. Fryderyk lived with his family in the Palace grounds. The father played the flute and violin; the mother played the piano and gave lessons to boys in the boarding house that the Chopins kept. Chopin was of slight build, and even in early childhood was prone to illnesses."
+  },
+  {
+    "id": "56fb7c108ddada1400cd645a",
+    "question": "What accounting method was utilized in this period?",
+    "reference_answer": "double-entry bookkeeping",
+    "context": "In central and northern Italy and in Flanders, the rise of towns that were to a degree self-governing stimulated economic growth and created an environment for new types of trade associations. Commercial cities on the shores of the Baltic entered into agreements known as the Hanseatic League, and the Italian Maritime republics such as Venice, Genoa, and Pisa expanded their trade throughout the Mediterranean.[V] Great trading fairs were established and flourished in northern France during the period, allowing Italian and German merchants to trade with each other as well as local merchants. In the late 13th century new land and sea routes to the Far East were pioneered, famously described in The Travels of Marco Polo written by one of the traders, Marco Polo (d. 1324). Besides new trading opportunities, agricultural and technological improvements enabled an increase in crop yields, which in turn allowed the trade networks to expand. Rising trade brought new methods of dealing with money, and gold coinage was again minted in Europe, first in Italy and later in France and other countries. New forms of commercial contracts emerged, allowing risk to be shared among merchants. Accounting methods improved, partly through the use of double-entry bookkeeping; letters of credit also appeared, allowing easy transmission of money."
+  },
+  {
+    "id": "572834d3ff5b5019007d9f12",
+    "question": "What is the ratio of black and Asian schoolchildren to white schoolchildren?",
+    "reference_answer": "about six to four",
+    "context": "Across London, Black and Asian children outnumber White British children by about six to four in state schools. Altogether at the 2011 census, of London's 1,624,768 population aged 0 to 15, 46.4 per cent were White, 19.8 per cent were Asian, 19 per cent were Black, 10.8 per cent were Mixed and 4 per cent represented another ethnic group. In January 2005, a survey of London's ethnic and religious diversity claimed that there were more than 300 languages spoken in London and more than 50 non-indigenous communities with a population of more than 10,000. Figures from the Office for National Statistics show that, in 2010[update], London's foreign-born population was 2,650,000 (33 per cent), up from 1,630,000 in 1997."
+  },
+  {
+    "id": "5726dcaff1498d1400e8ed9e",
+    "question": "What union are the members of the Yale University Police Department a part of?",
+    "reference_answer": "Yale Police Benevolent Association",
+    "context": "Much of Yale University's staff, including most maintenance staff, dining hall employees, and administrative staff, are unionized. Clerical and technical employees are represented by Local 34 of UNITE HERE and service and maintenance workers by Local 35 of the same international. Together with the Graduate Employees and Students Organization (GESO), an unrecognized union of graduate employees, Locals 34 and 35 make up the Federation of Hospital and University Employees. Also included in FHUE are the dietary workers at Yale-New Haven Hospital, who are members of 1199 SEIU. In addition to these unions, officers of the Yale University Police Department are members of the Yale Police Benevolent Association, which affiliated in 2005 with the Connecticut Organization for Public Safety Employees. Finally, Yale security officers voted to join the International Union of Security, Police and Fire Professionals of America in fall 2010 after the National Labor Relations Board ruled they could not join AFSCME; the Yale administration contested the election."
+  },
+  {
+    "id": "5725d449ec44d21400f3d665",
+    "question": "In the Americas rambla is mostly used to refer to what?",
+    "reference_answer": "\"coastal avenue\"",
+    "context": "The Rambla is an avenue that goes along the entire coastline of Montevideo. The literal meaning of the Spanish word rambla is \"avenue\" or \"watercourse\", but in the Americas it is mostly used as \"coastal avenue\", and since all the southern departments of Uruguay border either the Río de la Plata or the Atlantic Ocean, they all have ramblas as well. As an integral part of Montevidean identity, the Rambla has been included by Uruguay in the Indicative List of World Heritage sites, though it has not received this status. Previously, the entire Rambla was called Rambla Naciones Unidas (\"United Nations\"), but in recent times different names have been given to specific parts of it."
+  },
+  {
+    "id": "56fa5af68f12f31900630130",
+    "question": "What objects do musicians have to have in order to play woodwind instruments?",
+    "reference_answer": "reeds",
+    "context": "Despite their collective name, not all woodwind instruments are made entirely of wood. The reeds used to play them, however, are usually made from Arundo donax, a type of monocot cane plant."
+  },
+  {
+    "id": "570dfdf40b85d914000d7c7e",
+    "question": "Which city is the most populous city in Victoria?",
+    "reference_answer": "Melbourne",
+    "context": "Melbourne (/ˈmɛlbərn/, AU i/ˈmɛlbən/) is the capital and most populous city in the Australian state of Victoria, and the second most populous city in Australia and Oceania. The name \"Melbourne\" refers to the area of urban agglomeration (as well as a census statistical division) spanning 9,900 km2 (3,800 sq mi) which comprises the broader metropolitan area, as well as being the common name for its city centre. The metropolis is located on the large natural bay of Port Phillip and expands into the hinterlands towards the Dandenong and Macedon mountain ranges, Mornington Peninsula and Yarra Valley. Melbourne consists of 31 municipalities. It has a population of 4,347,955 as of 2013, and its inhabitants are called Melburnians."
+  },
+  {
+    "id": "5726a25cf1498d1400e8e581",
+    "question": "What is one of the weaknesses The Sun thought Blair possessed?",
+    "reference_answer": "failure to control immigration",
+    "context": "Despite being a persistent critic of some of the government's policies, the paper supported Labour in both subsequent elections the party won. For the 2005 general election, The Sun backed Blair and Labour for a third consecutive election win and vowed to give him \"one last chance\" to fulfil his promises, despite berating him for several weaknesses including a failure to control immigration. However, it did speak of its hope that the Conservatives (led by Michael Howard) would one day be fit for a return to government. This election (Blair had declared it would be his last as prime minister) resulted in Labour's third successive win but with a much reduced majority."
+  },
+  {
+    "id": "56e16a5ecd28a01900c678bd",
+    "question": "In what year did Paramount Pictures purchase DreamWorks?",
+    "reference_answer": "2005",
+    "context": "In late 2005, Viacom's Paramount Pictures acquired DreamWorks SKG after acquisition talks between GE and DreamWorks stalled. Universal's long time chairperson, Stacey Snider, left the company in early 2006 to head up DreamWorks. Snider was replaced by then-Vice Chairman Marc Shmuger and Focus Features head David Linde. On October 5, 2009, Marc Shmuger and David Linde were ousted and their co-chairperson jobs consolidated under former president of worldwide marketing and distribution Adam Fogelson becoming the single chairperson. Donna Langley was also upped to co-chairperson. In 2009, Stephanie Sperber founded Universal Partnerships & Licensing within Universal to license consumer products for Universal. In September 2013, Adam Fogelson was ousted as co-chairman of Universal Pictures, promoting Donna Langley to sole-chairman. In addition, NBCUniversal International Chairman, Jeff Shell, would be appointed as Chairman of the newly created Filmed Entertainment Group. Longtime studio head Ron Meyer would give up oversight of the film studio and appointed Vice Chairman of NBCUniversal, providing consultation to CEO Steve Burke on all of the company's operations. Meyers still retains oversight of Universal Parks and Resorts."
+  },
+  {
+    "id": "56e0d358231d4119001ac3f8",
+    "question": "What does IRC stand for?",
+    "reference_answer": "Internet Relay Chat",
+    "context": "Available web browsers range in features from minimal, text-based user interfaces with bare-bones support for HTML to rich user interfaces supporting a wide variety of file formats and protocols. Browsers which include additional components to support e-mail, Usenet news, and Internet Relay Chat (IRC), are sometimes referred to as \"Internet suites\" rather than merely \"web browsers\"."
+  },
+  {
+    "id": "57277c575951b619008f8b15",
+    "question": "Is TB common or uncommon in the United States?",
+    "reference_answer": "uncommon",
+    "context": "It is the most widely used vaccine worldwide, with more than 90% of all children being vaccinated. The immunity it induces decreases after about ten years. As tuberculosis is uncommon in most of Canada, the United Kingdom, and the United States, BCG is administered only to those people at high risk. Part of the reasoning against the use of the vaccine is that it makes the tuberculin skin test falsely positive, reducing the test's use in screening. A number of new vaccines are currently in development."
+  },
+  {
+    "id": "56e16caee3433e1400422f04",
+    "question": "What is the origin of language elements found in Catalan and not in Spanish?",
+    "reference_answer": "Germanic",
+    "context": "The Germanic superstrate has had different outcomes in Spanish and Catalan. For example, Catalan fang \"mud\" and rostir \"to roast\", of Germanic origin, contrast with Spanish lodo and asar, of Latin origin; whereas Catalan filosa \"spinning wheel\" and pols \"temple\", of Latin origin, contrast with Spanish rueca and sien, of Germanic origin."
+  },
+  {
+    "id": "5726acfcf1498d1400e8e6d8",
+    "question": "What is another term for vegetables that was used?",
+    "reference_answer": "pulses",
+    "context": "The first recorded nutritional experiment with human subjects is found in the Bible's Book of Daniel. Daniel and his friends were captured by the king of Babylon during an invasion of Israel. Selected as court servants, they were to share in the king's fine foods and wine. But they objected, preferring vegetables (pulses) and water in accordance with their Jewish dietary restrictions. The king's chief steward reluctantly agreed to a trial. Daniel and his friends received their diet for 10 days and were then compared to the king's men. Appearing healthier, they were allowed to continue with their diet."
+  },
+  {
+    "id": "5726a9f5dd62a815002e8c60",
+    "question": "What is another cathedral in which simple cylindrical columns stand out more than the Gothic features?",
+    "reference_answer": "Notre Dame de Paris",
+    "context": "At the Abbey Saint-Denis, Noyon Cathedral, Notre Dame de Paris and at the eastern end of Canterbury Cathedral in England, simple cylindrical columns predominate over the Gothic forms of clustered columns and shafted piers. Wells Cathedral in England, commenced at the eastern end in 1175, was the first building in which the designer broke free from Romanesque forms. The architect entirely dispensed with the round arch in favour of the pointed arch and with cylindrical columns in favour of piers composed of clusters of shafts which lead into the mouldings of the arches. The transepts and nave were continued by Adam Locke in the same style and completed in about 1230. The character of the building is entirely Gothic. Wells Cathedral is thus considered the first truly Gothic cathedral."
+  },
+  {
+    "id": "573113b905b4da19006bcd4e",
+    "question": "The Oxfordian stage is also known as what?",
+    "reference_answer": "late Jurassic period",
+    "context": "The earliest known avialan fossils come from the Tiaojishan Formation of China, which has been dated to the late Jurassic period (Oxfordian stage), about 160 million years ago. The avialan species from this time period include Anchiornis huxleyi, Xiaotingia zhengi, and Aurornis xui. The well-known early avialan, Archaeopteryx, dates from slightly later Jurassic rocks (about 155 million years old) from Germany. Many of these early avialans shared unusual anatomical features that may be ancestral to modern birds, but were later lost during bird evolution. These features include enlarged claws on the second toe which may have been held clear of the ground in life, and long feathers or \"hind wings\" covering the hind limbs and feet, which may have been used in aerial maneuvering."
+  },
+  {
+    "id": "5723d4e2f6b826140030fca9",
+    "question": "How old was Victoria when she met Albert?",
+    "reference_answer": "17",
+    "context": "Victoria wrote to her uncle Leopold, whom Victoria considered her \"best and kindest adviser\", to thank him \"for the prospect of great happiness you have contributed to give me, in the person of dear Albert ... He possesses every quality that could be desired to render me perfectly happy. He is so sensible, so kind, and so good, and so amiable too. He has besides the most pleasing and delightful exterior and appearance you can possibly see.\" However at 17, Victoria, though interested in Albert, was not yet ready to marry. The parties did not undertake a formal engagement, but assumed that the match would take place in due time."
+  },
+  {
+    "id": "56db1c56e7c41114004b4d54",
+    "question": "What band does Chris Daughtry sing for?",
+    "reference_answer": "Daughtry",
+    "context": "Despite being eliminated earlier in the season, Chris Daughtry (as lead of the band Daughtry) became the most successful recording artist from this season. Other contestants, such as Hicks, McPhee, Bucky Covington, Mandisa, Kellie Pickler, and Elliott Yamin have had varying levels of success."
+  },
+  {
+    "id": "5728c8262ca10214002da7b7",
+    "question": "What area of commerce did Estonia need to expand?",
+    "reference_answer": "export-generating industries",
+    "context": "In 2007, however, a large current account deficit and rising inflation put pressure on Estonia's currency, which was pegged to the Euro, highlighting the need for growth in export-generating industries. Estonia exports mainly machinery and equipment, wood and paper, textiles, food products, furniture, and metals and chemical products. Estonia also exports 1.562 billion kilowatt hours of electricity annually. At the same time Estonia imports machinery and equipment, chemical products, textiles, food products and transportation equipment. Estonia imports 200 million kilowatt hours of electricity annually."
+  },
+  {
+    "id": "572ec86dc246551400ce466c",
+    "question": "What was the population of China in 2 AD?",
+    "reference_answer": "57,671,400",
+    "context": "From roughly 115 to 60 BC, Han forces fought the Xiongnu over control of the oasis city-states in the Tarim Basin. Han was eventually victorious and established the Protectorate of the Western Regions in 60 BC, which dealt with the region's defense and foreign affairs. The Han also expanded southward. The naval conquest of Nanyue in 111 BC expanded the Han realm into what are now modern Guangdong, Guangxi, and northern Vietnam. Yunnan was brought into the Han realm with the conquest of the Dian Kingdom in 109 BC, followed by parts of the Korean Peninsula with the colonial establishments of Xuantu Commandery and Lelang Commandery in 108 BC. In China's first known nationwide census taken in 2 AD, the population was registered as having 57,671,400 individuals in 12,366,470 households."
+  },
+  {
+    "id": "56f7197b711bf01900a4495e",
+    "question": "By the end of 2016, how many people are projected to be working onsite at WestQuay Watermark?",
+    "reference_answer": "1,550",
+    "context": "Significant employers in Southampton include The University of Southampton, Southampton Solent University, Southampton Airport, Ordnance Survey, BBC South, the NHS, ABP and Carnival UK. Southampton is noted for its association with the RMS Titanic, the Spitfire and more generally in the World War II narrative as one of the departure points for D-Day, and more recently as the home port of a number of the largest cruise ships in the world. Southampton has a large shopping centre and retail park called WestQuay. In October 2014, the City Council approved a follow-up from the WestQuay park, called WestQuay Watermark. Construction by Sir Robert McAlpine commenced in January 2015. Hammerson, the owners of the retail park, aim to have at least 1,550 people employed on its premises at year-end 2016."
+  },
+  {
+    "id": "57270465f1498d1400e8f250",
+    "question": "What is Roberts power on the Comcast board?",
+    "reference_answer": "\"undilutable 33% voting power over the company\"",
+    "context": "Comcast is sometimes described as a family business. Brian L. Roberts, Chairman, President, and CEO of Comcast, is son of co-founder Ralph Roberts. Roberts owns or controls just over 1% of all Comcast shares but all of the Class B supervoting shares, which gives him an \"undilutable 33% voting power over the company\". Legal expert Susan P. Crawford has said this gives him \"effective control over its [Comcast's] every step\". In 2010, he was one of the highest-paid executives in the United States, with total compensation of about $31 million."
+  },
+  {
+    "id": "56df57b996943c1400a5d3da",
+    "question": "Which treaty did Russia sign in order to give land and gain peace during World War I?",
+    "reference_answer": "the Treaty of Brest-Litovsk",
+    "context": "On January 25, 1918, at the third meeting of the All-Russian Congress of Soviets, the unrecognized state was renamed the Soviet Russian Republic. On March 3, 1918, the Treaty of Brest-Litovsk was signed, giving away much of the land of the former Russian Empire to Germany, in exchange for peace in World War I. On July 10, 1918, the Russian Constitution of 1918 renamed the country the Russian Socialist Federative Soviet Republic. By 1918, during the Russian Civil War, several states within the former Russian Empire had seceded, reducing the size of the country even more."
+  },
+  {
+    "id": "572f457104bcaa1900d767fd",
+    "question": "The city has two bike Action Plans of how many years?",
+    "reference_answer": "5-year and 20",
+    "context": "The city is also in the process of implementing a 5-year and 20 year Bike Action Plan with a goal of attaining 14 to 35% bicycle transportation mode share by 2030 through the installation of enhanced bicycle infrastructure throughout the city. Other environmentally focused initiatives include curbside recycling, curbside composting bins (in addition to trash, yard-waste, and recycle bins), farmers' markets, community gardens, garden-share, an urban forest initiative, a hazardous materials home-collection service, green business certification, and a municipal bus system which is currently being revamped to integrate with the soon-to-open Expo Line."
+  },
+  {
+    "id": "572629b789a1e219009ac480",
+    "question": "In what language was the first book of the Bible conceived?",
+    "reference_answer": "Greek",
+    "context": "Greek-speaking communities of the Hellenized East were instrumental in the spread of early Christianity in the 2nd and 3rd centuries, and Christianity's early leaders and writers (notably St Paul) were mostly Greek-speaking, though generally not from Greece itself. The New Testament was written in Greek, and some of its sections (Corinthians, Thessalonians, Philippians, Revelation of St. John of Patmos) attest to the importance of churches in Greece in early Christianity. Nevertheless, much of Greece clung tenaciously to paganism, and ancient Greek religious practices were still in vogue in the late 4th century AD, when they were outlawed by the Roman emperor Theodosius I in 391-392. The last recorded Olympic games were held in 393, and many temples were destroyed or damaged in the century that followed. In Athens and rural areas, paganism is attested well into the sixth century AD and even later. The closure of the Neoplatonic Academy of Athens by the emperor Justinian in 529 is considered by many to mark the end of antiquity, although there is evidence that the Academy continued its activities for some time after that. Some remote areas such as the southeastern Peloponnese remained pagan until well into the 10th century AD."
+  },
+  {
+    "id": "57323373b9d445190005e8b4",
+    "question": "What are Lipananahay?",
+    "reference_answer": "Armenians from Lebanon",
+    "context": "Within the diasporan Armenian community, there is an unofficial classification of the different kinds of Armenians. For example, Armenians who originate from Iran are referred to as Parskahay (Պարսկահայ), while Armenians from Lebanon are usually referred to as Lipananahay (Լիբանանահայ). Armenians of the Diaspora are the primary speakers of the Western dialect of the Armenian language. This dialect has considerable differences with Eastern Armenian, but speakers of either of the two variations can usually understand each other. Eastern Armenian in the diaspora is primarily spoken in Iran and European countries such as Ukraine, Russia, and Georgia (where they form a majority in the Samtskhe-Javakheti province). In diverse communities (such as in Canada and the U.S.) where many different kinds of Armenians live together, there is a tendency for the different groups to cluster together."
+  },
+  {
+    "id": "5731ef6b0fdd8d15006c6675",
+    "question": "What type of personnel did every camp have?",
+    "reference_answer": "religious",
+    "context": "Each camp had its own religious personnel; standard bearers, priestly officers and their assistants, including a haruspex, and housekeepers of shrines and images. A senior magistrate-commander (sometimes even a consul) headed it, his chain of subordinates ran it and a ferocious system of training and discipline ensured that every citizen-soldier knew his duty. As in Rome, whatever gods he served in his own time seem to have been his own business; legionary forts and vici included shrines to household gods, personal deities and deities otherwise unknown. From the earliest Imperial era, citizen legionaries and provincial auxiliaries gave cult to the emperor and his familia on Imperial accessions, anniversaries and their renewal of annual vows. They celebrated Rome's official festivals in absentia, and had the official triads appropriate to their function – in the Empire, Jupiter, Victoria and Concordia were typical. By the early Severan era, the military also offered cult to the Imperial divi, the current emperor's numen, genius and domus (or familia), and special cult to the Empress as \"mother of the camp.\" The near ubiquitous legionary shrines to Mithras of the later Imperial era were not part of official cult until Mithras was absorbed into Solar and Stoic Monism as a focus of military concordia and Imperial loyalty."
+  },
+  {
+    "id": "5726df6d708984140094d43d",
+    "question": "In what year did Count Karl von Buol deliver the Vienna Conference news to the Russians?",
+    "reference_answer": "1853",
+    "context": "The European powers continued to pursue diplomatic avenues. The representatives of the four neutral Great Powers—the United Kingdom, France, Austria and Prussia—met in Vienna, where they drafted a note that they hoped would be acceptable to both the Russians and the Ottomans. The peace terms arrived at by the four powers at the Vienna Conference were delivered to the Russians by the Austrian Foreign Minister Count Karl von Buol on 5 December 1853. The note met with the approval of Nicholas I; however, Abdülmecid I rejected the proposal, feeling that the document's poor phrasing left it open to many different interpretations. The United Kingdom, France, and Austria united in proposing amendments to mollify the Sultan, but the court of St. Petersburg ignored their suggestions.:143 The UK and France then set aside the idea of continuing negotiations, but Austria and Prussia did not believe that the rejection of the proposed amendments justified the abandonment of the diplomatic process."
+  },
+  {
+    "id": "572ff927947a6a140053cebe",
+    "question": "What ancient city dates back as early as 4395 BC in Iran?",
+    "reference_answer": "Susa",
+    "context": "The emergence of Susa as a city, as determined by radiocarbon dating, dates back to early 4,395 BC. There are dozens of prehistoric sites across the Iranian plateau, pointing to the existence of ancient cultures and urban settlements in the 4th millennium BC. During the Bronze Age, Iran was home to several civilizations including Elam, Jiroft, and Zayande River. Elam, the most prominent of these civilizations, developed in the southwest of Iran, alongside those in Mesopotamia. The emergence of writing in Elam was paralleled to Sumer, and the Elamite cuneiform was developed since the 3rd millennium BC."
+  },
+  {
+    "id": "5709eb696d058f1900182c23",
+    "question": "What are non primarily gold and silver coins valuable for?",
+    "reference_answer": "their numismatic value",
+    "context": "Technically, all these coins are still legal tender at face value, though some are far more valuable today for their numismatic value, and for gold and silver coins, their precious metal value. From 1965 to 1970 the Kennedy half dollar was the only circulating coin with any silver content, which was removed in 1971 and replaced with cupronickel. However, since 1992, the U.S. Mint has produced special Silver Proof Sets in addition to the regular yearly proof sets with silver dimes, quarters, and half dollars in place of the standard copper-nickel versions. In addition, an experimental $4.00 (Stella) coin was also minted in 1879, but never placed into circulation, and is properly considered to be a pattern rather than an actual coin denomination."
+  },
+  {
+    "id": "56dedfc3c65bf219000b3d9f",
+    "question": "What position does Schwarzenegger hold with the Institute?",
+    "reference_answer": "chairman",
+    "context": "In 2012, Schwarzenegger helped to found the Schwarzenegger Institute for State and Global Policy, which is a part of the USC Sol Price School of Public Policy at the University of Southern California. The Institute's mission is to \"[advance] post-partisanship, where leaders put people over political parties and work together to find the best ideas and solutions to benefit the people they serve,\" and to \"seek to influence public policy and public debate in finding solutions to the serious challenges we face.\" Schwarzenegger serves as chairman of the Institute."
+  },
+  {
+    "id": "56d3852a59d6e4140014661a",
+    "question": "Who came in second on season two of American Idol? ",
+    "reference_answer": "Clay Aiken",
+    "context": "Voting results have been a consistent source of controversy. The mechanism of voting had also aroused considerable criticisms, most notably in season two when Ruben Studdard beat Clay Aiken in a close vote, and in season eight, when the massive increase in text votes (100 million more text votes than season 7) fueled the texting controversy. Concerns about power voting have been expressed from the very first season. Since 2004, votes also have been affected to a limited degree by online communities such as DialIdol, Vote for the Worst (closed in 2013), and Vote for the Girls (started 2010)."
+  },
+  {
+    "id": "5735ba6ee853931400426aef",
+    "question": "How many temples are present in Kathmandu's Durbar Square?",
+    "reference_answer": "50",
+    "context": "The literal meaning of Durbar Square is a \"place of palaces\". There are three preserved Durbar Squares in Kathmandu valley and one unpreserved in Kirtipur. The Durbar Square of Kathmandu is located in the old city and has heritage buildings representing four kingdoms (Kantipur, Lalitpur, Bhaktapur, Kirtipur); the earliest is the Licchavi dynasty. The complex has 50 temples and is distributed in two quadrangles of the Durbar Square. The outer quadrangle has the Kasthamandap, Kumari Ghar, and Shiva-Parvati Temple; the inner quadrangle has the Hanuman Dhoka palace. The squares were severely damaged in the April 2015 Nepal earthquake."
+  },
+  {
+    "id": "570d7376fed7b91900d46148",
+    "question": "The Army will be keeping 5,681 of what vehicle?",
+    "reference_answer": "Oshkosh M-ATV",
+    "context": "The Pentagon bought 25,000 MRAP vehicles since 2007 in 25 variants through rapid acquisition with no long-term plans for the platforms. The Army plans to divest 7,456 vehicles and retain 8,585. Of the total number of vehicles the Army will keep, 5,036 will be put in storage, 1,073 will be used for training, and the remainder will be spread across the active force. The Oshkosh M-ATV will be kept the most at 5,681 vehicles, as it is smaller and lighter than other MRAPs for off-road mobility. The other most retained vehicle will be the Navistar MaxxPro Dash with 2,633 vehicles, plus 301 Maxxpro ambulances. Thousands of other MRAPs like the Cougar, BAE Caiman, and larger MaxxPros will be disposed of."
+  },
+  {
+    "id": "572686005951b619008f7585",
+    "question": "Who called for Korean elections in 1950?",
+    "reference_answer": "Kim Il-sung",
+    "context": "On 7 June 1950, Kim Il-sung called for a Korea-wide election on 5–8 August 1950 and a consultative conference in Haeju on 15–17 June 1950. On 11 June, the North sent three diplomats to the South, as a peace overture that Rhee rejected. On 21 June, Kim Il-Sung revised his war plan to involve general attack across the 38th parallel, rather than a limited operation in the Ongjin peninsula. Kim was concerned that South Korean agents had learned about the plans and South Korean forces were strengthening their defenses. Stalin agreed to this change of plan."
+  },
+  {
+    "id": "56df76c85ca0a614008f9ac7",
+    "question": "What did Bell never put in his study?",
+    "reference_answer": "telephone",
+    "context": "Bell's father, grandfather, and brother had all been associated with work on elocution and speech, and both his mother and wife were deaf, profoundly influencing Bell's life's work. His research on hearing and speech further led him to experiment with hearing devices which eventually culminated in Bell being awarded the first U.S. patent for the telephone in 1876.[N 4] Bell considered his most famous invention an intrusion on his real work as a scientist and refused to have a telephone in his study.[N 5]"
+  },
+  {
+    "id": "570df27f0dc6ce1900204d41",
+    "question": "In what stage is youth overwhelmed by feelings of inner turmoil regarding their sexual orientation?",
+    "reference_answer": "identity confusion",
+    "context": "In 1989, Troiden proposed a four-stage model for the development of homosexual sexual identity. The first stage, known as sensitization, usually starts in childhood, and is marked by the child's becoming aware of same-sex attractions. The second stage, identity confusion, tends to occur a few years later. In this stage, the youth is overwhelmed by feelings of inner turmoil regarding their sexual orientation, and begins to engage sexual experiences with same-sex partners. In the third stage of identity assumption, which usually takes place a few years after the adolescent has left home, adolescents begin to come out to their family and close friends, and assumes a self-definition as gay, lesbian, or bisexual. In the final stage, known as commitment, the young adult adopts their sexual identity as a lifestyle. Therefore, this model estimates that the process of coming out begins in childhood, and continues through the early to mid 20s. This model has been contested, and alternate ideas have been explored in recent years."
+  },
+  {
+    "id": "56e146bde3433e1400422d35",
+    "question": "What was a nickname of Florence Lawrence?",
+    "reference_answer": "The Biograph Girl",
+    "context": "Soon, Laemmle and other disgruntled nickelodeon owners decided to avoid paying Edison by producing their own pictures. In June 1909, Laemmle started the Yankee Film Company with partners Abe Stern and Julius Stern. That company quickly evolved into the Independent Moving Pictures Company (IMP), with studios in Fort Lee, New Jersey, where many early films in America's first motion picture industry were produced in the early 20th century. Laemmle broke with Edison's custom of refusing to give billing and screen credits to performers. By naming the movie stars, he attracted many of the leading players of the time, contributing to the creation of the star system. In 1910, he promoted Florence Lawrence, formerly known as \"The Biograph Girl\", and actor King Baggot, in what may be the first instance of a studio using stars in its marketing."
+  },
+  {
+    "id": "5727b4f53acd2414000dea40",
+    "question": "About how many people died in 2010 carrying both HIV and TB?",
+    "reference_answer": "0.35 million",
+    "context": "Roughly one-third of the world's population has been infected with M. tuberculosis, with new infections occurring in about 1% of the population each year. However, most infections with M. tuberculosis do not cause TB disease, and 90–95% of infections remain asymptomatic. In 2012, an estimated 8.6 million chronic cases were active. In 2010, 8.8 million new cases of TB were diagnosed, and 1.20–1.45 million deaths occurred, most of these occurring in developing countries. Of these 1.45 million deaths, about 0.35 million occur in those also infected with HIV."
+  },
+  {
+    "id": "5725d7d789a1e219009abf9b",
+    "question": "When did Father Jose Manuel Perez Castellano die?",
+    "reference_answer": "1815",
+    "context": "The first public library in Montevideo was formed by the initial donation of the private library of Father José Manuel Pérez Castellano, who died in 1815. Its promoter, director and organizer was Father Dámaso Antonio Larrañaga, who also made a considerable donation along with donations from José Raimundo Guerra, as well as others from the Convent of San Francisco in Salta. In 1816 its stock was 5,000 volumes.[citation needed] The current building of the National Library of Uruguay (Biblioteca Pública de Uruguay) was designed by Luis Crespi in the Neoclassical style and occupies an area of 4,000 square metres (43,000 sq ft). Construction began in 1926 and it was finally inaugurated in 1964. Its current collection amounts to roughly 900,000 volumes."
+  },
+  {
+    "id": "572844c5ff5b5019007da068",
+    "question": "When did devolution in the UK begin?",
+    "reference_answer": "1914",
+    "context": "The United Kingdom has traditionally been governed as a unitary state by the Westminster Parliament in London. Instead of adopting a federal model, the UK has relied on gradual devolution to decentralise political power. Devolution in the UK began with the Government of Ireland Act 1914 which granted home rule to Ireland as a constituent country of the former United Kingdom of Great Britain and Ireland. Following the partition of Ireland in 1921 which saw the creation of the sovereign Irish Free State (which eventually evolved into the modern day Republic of Ireland), Northern Ireland retained its devolved government through the Parliament of Northern Ireland, the only part of the UK to have such a body at this time. This body was suspended in 1972 and Northern Ireland was governed by direct rule during the period of conflict known as The Troubles."
+  },
+  {
+    "id": "573269d2b9d445190005eb03",
+    "question": "When did the Bronx Museum of the Arts open?",
+    "reference_answer": "1971",
+    "context": "The Bronx Museum of the Arts, founded in 1971, exhibits 20th century and contemporary art through its central museum space and 11,000 square feet (1,000 m2) of galleries. Many of its exhibitions are on themes of special interest to the Bronx. Its permanent collection features more than 800 works of art, primarily by artists from Africa, Asia and Latin America, including paintings, photographs, prints, drawings, and mixed media. The museum was temporarily closed in 2006 while it underwent a major expansion designed by the architectural firm Arquitectonica."
+  },
+  {
+    "id": "5726ecae708984140094d63e",
+    "question": "Under what Emperor did this group sit?",
+    "reference_answer": "Justinian I",
+    "context": "Law offers more ambiguity. Some writings of Plato and Aristotle, the law tables of Hammurabi of Babylon, or even the early parts of the Bible could be seen as legal literature. Roman civil law as codified in the Corpus Juris Civilis during the reign of Justinian I of the Byzantine Empire has a reputation as significant literature. The founding documents of many countries, including Constitutions and Law Codes, can count as literature; however, most legal writings rarely exhibit much literary merit, as they tend to be rather Written by Samuel Dean."
+  },
+  {
+    "id": "56fde15e761e401900d28c29",
+    "question": "How many words of memory could be stored with the Z3?",
+    "reference_answer": "64",
+    "context": "In 1941, Zuse followed his earlier machine up with the Z3, the world's first working electromechanical programmable, fully automatic digital computer. The Z3 was built with 2000 relays, implementing a 22 bit word length that operated at a clock frequency of about 5–10 Hz. Program code was supplied on punched film while data could be stored in 64 words of memory or supplied from the keyboard. It was quite similar to modern machines in some respects, pioneering numerous advances such as floating point numbers. Replacement of the hard-to-implement decimal system (used in Charles Babbage's earlier design) by the simpler binary system meant that Zuse's machines were easier to build and potentially more reliable, given the technologies available at that time. The Z3 was Turing complete."
+  },
+  {
+    "id": "5726e6d6f1498d1400e8ef5c",
+    "question": "When was the Niger Delta Nembe Creek Oil field found?",
+    "reference_answer": "1973",
+    "context": "The Niger Delta Nembe Creek Oil field was discovered in 1973 and produces from middle Miocene deltaic sandstone-shale in an anticline structural trap at a depth of 2–4 km. In June 2013, the company announced a strategic review of its operations in Nigeria, hinting that assets could be divested. While many international oil companies have operated there for decades, by 2014 most were making moves to divest their interests, citing a range of issues including oil theft. In August 2014, Shell Oil Company said it was finalising its interests in four Nigerian oil fields."
+  },
+  {
+    "id": "572798f7708984140094e1e0",
+    "question": "How long has Switzerland traditionally been neutral?",
+    "reference_answer": "since the end of its expansion in 1515",
+    "context": "Traditionally, Switzerland avoids alliances that might entail military, political, or direct economic action and has been neutral since the end of its expansion in 1515. Its policy of neutrality was internationally recognised at the Congress of Vienna in 1815. Only in 2002 did Switzerland become a full member of the United Nations and it was the first state to join it by referendum. Switzerland maintains diplomatic relations with almost all countries and historically has served as an intermediary between other states. Switzerland is not a member of the European Union; the Swiss people have consistently rejected membership since the early 1990s. However, Switzerland does participate in the Schengen Area."
+  },
+  {
+    "id": "570ce1bab3d812140066d2e4",
+    "question": "Deductions in execution and artistry are taken from what score?",
+    "reference_answer": "10.0",
+    "context": "A gymnast's score comes from deductions taken from their start value. The start value of a routine is based on the difficulty of the elements the gymnast attempts and whether or not the gymnast meets composition requirements. The composition requirements are different for each apparatus; this score is called the D score. Deductions in execution and artistry are taken from 10.0. This score is called the E score. The final score is calculated by taking deductions from the E score, and adding the result to the D score. Since 2007, the scoring system has changed by adding bonus plus the execution and then adding those two together to get the final score."
+  },
+  {
+    "id": "5723fc250dadf01500fa1fe1",
+    "question": "Who did Victorias eldest daughter marry?",
+    "reference_answer": "Prince Frederick William of Prussia",
+    "context": "Eleven days after Orsini's assassination attempt in France, Victoria's eldest daughter married Prince Frederick William of Prussia in London. They had been betrothed since September 1855, when Princess Victoria was 14 years old; the marriage was delayed by the Queen and Prince Albert until the bride was 17. The Queen and Albert hoped that their daughter and son-in-law would be a liberalising influence in the enlarging Prussian state. Victoria felt \"sick at heart\" to see her daughter leave England for Germany; \"It really makes me shudder\", she wrote to Princess Victoria in one of her frequent letters, \"when I look round to all your sweet, happy, unconscious sisters, and think I must give them up too – one by one.\" Almost exactly a year later, Princess Victoria gave birth to the Queen's first grandchild, Wilhelm, who would become the last German Kaiser."
+  },
+  {
+    "id": "5733b5a64776f419006610fe",
+    "question": "What area is under sea level?",
+    "reference_answer": "in the north (part of the Fergana Valley), and in the southern Kofarnihon and Vakhsh river valleys",
+    "context": "Tajikistan is landlocked, and is the smallest nation in Central Asia by area. It lies mostly between latitudes 36° and 41° N (a small area is north of 41°), and longitudes 67° and 75° E (a small area is east of 75°). It is covered by mountains of the Pamir range, and more than fifty percent of the country is over 3,000 meters (9,800 ft) above sea level. The only major areas of lower land are in the north (part of the Fergana Valley), and in the southern Kofarnihon and Vakhsh river valleys, which form the Amu Darya. Dushanbe is located on the southern slopes above the Kofarnihon valley."
+  },
+  {
+    "id": "56df70c65ca0a614008f9a41",
+    "question": "What local airport closed in 2011?",
+    "reference_answer": "Plymouth City Airport",
+    "context": "The city's airport was Plymouth City Airport about 4 miles (6 km) north of the city centre. The airport was home to the local airline Air Southwest, which operated flights across the United Kingdom and Ireland. In June 2003, a report by the South West RDA was published looking at the future of aviation in the south-west and the possible closure of airports. It concluded that the best option for the south-west was to close Plymouth City Airport and expand Exeter International Airport and Newquay Cornwall Airport, although it did conclude that this was not the best option for Plymouth. In April 2011, it was announced that the airport would close, which it did on 23 December. However, FlyPlymouth plans to reopen the city airport by 2018, which will provide daily services to various destinations including London."
+  },
+  {
+    "id": "57318409e6313a140071cffa",
+    "question": "Who are the Highland Quichuas primarily descended from?",
+    "reference_answer": "Inca",
+    "context": "Approximately 96.4% of Ecuador's Indigenous population are Highland Quichuas living in the valleys of the Sierra region. Primarily consisting of the descendents of Incans, they are Kichwa speakers and include the Caranqui, the Otavalos, the Cayambi, the Quitu-Caras, the Panzaleo, the Chimbuelo, the Salasacan, the Tugua, the Puruhá, the Cañari, and the Saraguro. Linguistic evidence suggests that the Salascan and the Saraguro may have been the descendants of Bolivian ethnic groups transplanted to Ecuador as mitimaes."
+  },
+  {
+    "id": "573259a00fdd8d15006c6a0a",
+    "question": "When was the Bronx added to NYC?",
+    "reference_answer": "the mid-19th century",
+    "context": "The Bronx street grid is irregular. Like the northernmost part of upper Manhattan, the West Bronx's hilly terrain leaves a relatively free-style street grid. Much of the West Bronx's street numbering carries over from upper Manhattan, but does not match it exactly; East 132nd Street is the lowest numbered street in the Bronx. This dates from the mid-19th century when the southwestern area of Westchester County west of the Bronx River, was incorporated into New York City and known as the Northside."
+  },
+  {
+    "id": "5706d7150eeca41400aa0e6a",
+    "question": "What kind of bird flies less efficiently?",
+    "reference_answer": "a bird that loads itself with food",
+    "context": "Theoretical analyses show that detours that increase flight distance by up to 20% will often be adaptive on aerodynamic grounds - a bird that loads itself with food to cross a long barrier flies less efficiently. However some species show circuitous migratory routes that reflect historical range expansions and are far from optimal in ecological terms. An example is the migration of continental populations of Swainson's thrush Catharus ustulatus, which fly far east across North America before turning south via Florida to reach northern South America; this route is believed to be the consequence of a range expansion that occurred about 10,000 years ago. Detours may also be caused by differential wind conditions, predation risk, or other factors."
+  },
+  {
+    "id": "572e94b2c246551400ce4380",
+    "question": "What Congress called for the drafting of the Endangered Species Act of 1973?",
+    "reference_answer": "the 93rd United States Congress",
+    "context": "President Richard Nixon declared current species conservation efforts to be inadequate and called on the 93rd United States Congress to pass comprehensive endangered species legislation. Congress responded with a completely rewritten law, the Endangered Species Act of 1973 which was signed by Nixon on December 28, 1973 (Pub.L. 93–205). It was written by a team of lawyers and scientists, including the first appointed head of the Council on Environmental Quality (CEQ),an outgrowth of NEPA (The \"National Environmental Policy Act of 1969\") Dr. Russell E. Train. Dr. Train was assisted by a core group of staffers, including Dr. Earl Baysinger at EPA (currently Assistant Chief, Office of Endangered Species and International. Activities), Dick Gutting (U.S. Commerce Dept. lawyer, currently joined NOAA the previous year (1972), and Dr. Gerard A. \"Jerry\" Bertrand, a marine biologist (Ph.D, Oregon State University) by training, who had transferred from his post as the Scientific Adviser to the U.S Army Corps of Engineers, office of the Commandant of the Corp. to join the newly formed White House office. The staff, under Dr. Train's leadership, incorporated dozens of new principles and ideas into the landmark legislation; crafting a document that completely changed the direction of environmental conservation in the United States. Dr. Bertrand is credited with writing the most challenged section of the Act, the \"takings\" clause - Section 2."
+  },
+  {
+    "id": "570ff55ab654c5140001f6f2",
+    "question": "In what year was Demarcus Sears convicted of kidnapping?",
+    "reference_answer": "1986",
+    "context": "As of November 2008, there is only one person on death row facing capital punishment who has not been convicted of murder. Demarcus Sears remains under a death sentence in Georgia for the crime of \"kidnapping with bodily injury.\" Sears was convicted in 1986 for the kidnapping and bodily injury of victim Gloria Ann Wilbur. Wilbur was kidnapped and beaten in Georgia, raped in Tennessee, and murdered in Kentucky. Sears was never charged with the murder of Wilbur in Kentucky, but was sentenced to death by a jury in Georgia for \"kidnapping with bodily injury.\""
+  },
+  {
+    "id": "56fdf762761e401900d28c73",
+    "question": "Computers that have multiple ALUs are called what?",
+    "reference_answer": "Superscalar",
+    "context": "Superscalar computers may contain multiple ALUs, allowing them to process several instructions simultaneously. Graphics processors and computers with SIMD and MIMD features often contain ALUs that can perform arithmetic on vectors and matrices."
+  },
+  {
+    "id": "5728cceb2ca10214002da814",
+    "question": "What term does Popper use that roughly means verisimilitude?",
+    "reference_answer": "truthlikeness",
+    "context": "Upon this basis, along with that of the logical content of assertions (where logical content is inversely proportional to probability), Popper went on to develop his important notion of verisimilitude or \"truthlikeness\". The intuitive idea behind verisimilitude is that the assertions or hypotheses of scientific theories can be objectively measured with respect to the amount of truth and falsity that they imply. And, in this way, one theory can be evaluated as more or less true than another on a quantitative basis which, Popper emphasises forcefully, has nothing to do with \"subjective probabilities\" or other merely \"epistemic\" considerations."
+  },
+  {
+    "id": "57270b235951b619008f8524",
+    "question": "Does the majority of fatalities from TB occur in developing countries or industrialized nations?",
+    "reference_answer": "developing countries",
+    "context": "One-third of the world's population is thought to be infected with TB. New infections occur in about 1% of the population each year. In 2014, there were 9.6 million cases of active TB which resulted in 1.5 million deaths. More than 95% of deaths occurred in developing countries. The number of new cases each year has decreased since 2000. About 80% of people in many Asian and African countries test positive while 5–10% of people in the United States population tests positive by the tuberculin test. Tuberculosis has been present in humans since ancient times."
+  },
+  {
+    "id": "572655ecdd62a815002e81dc",
+    "question": "What usually follows an initial inquiry of a candidate?",
+    "reference_answer": "an interview",
+    "context": "Candidates for Freemasonry will have met most active members of the Lodge they are joining before they are initiated. The process varies between jurisdictions, but the candidate will typically have been introduced by a friend at a Lodge social function, or at some form of open evening in the Lodge. In modern times, interested people often track down a local Lodge through the Internet. The onus is on candidates to ask to join; while candidates may be encouraged to ask, they are never invited. Once the initial inquiry is made, an interview usually follows to determine the candidate's suitability. If the candidate decides to proceed from here, the Lodge ballots on the application before he (or she, depending on the Masonic Jurisdiction) can be accepted."
+  },
+  {
+    "id": "5733b2a64776f4190066107d",
+    "question": "By what year had the situation in Europe cool down enough so that Joao VI would have been able to safely return to Lisbon?",
+    "reference_answer": "1815",
+    "context": "As a result of the change in its status and the arrival of the Portuguese royal family, Brazilian administrative, civic, economical, military, educational, and scientific apparatus were expanded and highly modernized. Portuguese and their allied British troops fought against the French Invasion of Portugal and by 1815 the situation in Europe had cooled down sufficiently that João VI would have been able to return safely to Lisbon. However, the King of Portugal remained in Brazil until the Liberal Revolution of 1820, which started in Porto, demanded his return to Lisbon in 1821."
+  },
+  {
+    "id": "572ff6f7a23a5019007fcbc3",
+    "question": "How many miles is Tuscon from Phoenix?",
+    "reference_answer": "118",
+    "context": "Tucson is located 118 mi (190 km) southeast of Phoenix and 60 mi (97 km) north of the United States - Mexico border. The 2010 United States Census puts the city's population at 520,116 with a metropolitan area population at 980,263. In 2009, Tucson ranked as the 32nd largest city and 52nd largest metropolitan area in the United States. A major city in the Arizona Sun Corridor, Tucson is the largest city in southern Arizona, the second largest in the state after Phoenix. It is also the largest city in the area of the Gadsden Purchase. As of 2015, The Greater Tucson Metro area has exceeded a population of 1 million."
+  },
+  {
+    "id": "570ce659fed7b91900d45aa3",
+    "question": "Which MacBook Pro port can transfer data at speeds up to 10 gigabits per second?",
+    "reference_answer": "Thunderbolt",
+    "context": "The current Mac product family uses Intel x86-64 processors. Apple introduced an emulator during the transition from PowerPC chips (called Rosetta), much as it did during the transition from Motorola 68000 architecture a decade earlier. The Macintosh is the only mainstream computer platform to have successfully transitioned to a new CPU architecture, and has done so twice. All current Mac models ship with at least 8 GB of RAM as standard other than the 1.4 GHz Mac Mini, MacBook Pro (without Retina Display), and MacBook Air. Current Mac computers use ATI Radeon or nVidia GeForce graphics cards as well as Intel graphics built into the main CPU. All current Macs (except for the MacBook Pro without Retina Display) do not ship with an optical media drive that includes a dual-function DVD/CD burner. Apple refers to this as a SuperDrive. Current Macs include two standard data transfer ports: USB and Thunderbolt (except for the MacBook (2015 version), which only has a USB-C port and headphone port). MacBook Pro, iMac, MacBook Air, and Mac Mini computers now also feature the \"Thunderbolt\" port, which Apple says can transfer data at speeds up to 10 gigabits per second. USB was introduced in the 1998 iMac G3 and is ubiquitous today, while FireWire is mainly reserved for high-performance devices such as hard drives or video cameras. Starting with the then-new iMac G5, released in October 2005, Apple started to include built-in iSight cameras on appropriate models, and a media center interface called Front Row that can be operated by an Apple Remote or keyboard for accessing media stored on the computer. Front Row has been discontinued as of 2011, however, and the Apple Remote is no longer bundled with new Macs."
+  },
+  {
+    "id": "572665e6f1498d1400e8de4e",
+    "question": "What is are the main themes of present-day botany?",
+    "reference_answer": "molecular genetics and epigenetics",
+    "context": "Modern botany is a broad, multidisciplinary subject with inputs from most other areas of science and technology. Research topics include the study of plant structure, growth and differentiation, reproduction, biochemistry and primary metabolism, chemical products, development, diseases, evolutionary relationships, systematics, and plant taxonomy. Dominant themes in 21st century plant science are molecular genetics and epigenetics, which are the mechanisms and control of gene expression during differentiation of plant cells and tissues. Botanical research has diverse applications in providing staple foods, materials such as timber, oil, rubber, fibre and drugs, in modern horticulture, agriculture and forestry, plant propagation, breeding and genetic modification, in the synthesis of chemicals and raw materials for construction and energy production, in environmental management, and the maintenance of biodiversity."
+  },
+  {
+    "id": "56dcff6466d3e219004dab9b",
+    "question": "On what major line of latitude is the Congo located?",
+    "reference_answer": "Equator",
+    "context": "Since the country is located on the Equator, the climate is consistent year-round, with the average day temperature being a humid 24 °C (75 °F) and nights generally between 16 °C (61 °F) and 21 °C (70 °F). The average yearly rainfall ranges from 1,100 millimetres (43 in) in south in the Niari Valley to over 2,000 millimetres (79 in) in central parts of the country. The dry season is from June to August while in the majority of the country the wet season has two rainfall maxima: one in March–May and another in September–November."
+  },
+  {
+    "id": "570d5595b3d812140066d6e5",
+    "question": "What was the unique purpose of the Prussian Army during peacetime?",
+    "reference_answer": "to prepare the overall war strategy",
+    "context": "The Prussian army was controlled by the General Staff, under Field Marshal Helmuth von Moltke. The Prussian army was unique in Europe for having the only such organisation in existence, whose purpose in peacetime was to prepare the overall war strategy, and in wartime to direct operational movement and organise logistics and communications. The officers of the General Staff were hand-picked from the Prussian Kriegsakademie (War Academy). Moltke embraced new technology, particularly the railroad and telegraph, to coordinate and accelerate mobilisation of large forces."
+  },
+  {
+    "id": "56cff5ff234ae51400d9c176",
+    "question": "What are the 3 main categories of solar cookers?",
+    "reference_answer": "box cookers, panel cookers and reflector cookers",
+    "context": "Solar cookers use sunlight for cooking, drying and pasteurization. They can be grouped into three broad categories: box cookers, panel cookers and reflector cookers. The simplest solar cooker is the box cooker first built by Horace de Saussure in 1767. A basic box cooker consists of an insulated container with a transparent lid. It can be used effectively with partially overcast skies and will typically reach temperatures of 90–150 °C (194–302 °F). Panel cookers use a reflective panel to direct sunlight onto an insulated container and reach temperatures comparable to box cookers. Reflector cookers use various concentrating geometries (dish, trough, Fresnel mirrors) to focus light on a cooking container. These cookers reach temperatures of 315 °C (599 °F) and above but require direct light to function properly and must be repositioned to track the Sun."
+  },
+  {
+    "id": "572670f2f1498d1400e8dfb4",
+    "question": "The first post- reconstruction era republican elected to florida ",
+    "reference_answer": "William C. Cramer in 1954 from Pinellas County",
+    "context": "The first post-Reconstruction era Republican elected to Congress from Florida was William C. Cramer in 1954 from Pinellas County on the Gulf Coast, where demographic changes were underway. In this period, African Americans were still disenfranchised by the state's constitution and discriminatory practices; in the 19th century they had made up most of the Republican Party. Cramer built a different Republican Party in Florida, attracting local white conservatives and transplants from northern and midwestern states. In 1966 Claude R. Kirk, Jr. was elected as the first post-Reconstruction Republican governor, in an upset election. In 1968 Edward J. Gurney, also a white conservative, was elected as the state's first post-reconstruction Republican US Senator. In 1970 Democrats took the governorship and the open US Senate seat, and maintained dominance for years."
+  },
+  {
+    "id": "57278a8b5951b619008f8cdc",
+    "question": "Why was a platform used?",
+    "reference_answer": "the hands may not have been able to support the weight",
+    "context": "Another issue has been the use of a hypopodium as a standing platform to support the feet, given that the hands may not have been able to support the weight. In the 17th century Rasmus Bartholin considered a number of analytical scenarios of that topic. In the 20th century, forensic pathologist Frederick Zugibe performed a number of crucifixion experiments by using ropes to hang human subjects at various angles and hand positions. His experiments support an angled suspension, and a two-beamed cross, and perhaps some form of foot support, given that in an Aufbinden form of suspension from a straight stake (as used by the Nazis in the Dachau concentration camp during World War II), death comes rather quickly."
+  },
+  {
+    "id": "572407900ba9f01400d97b2d",
+    "question": "who was britains closest ally since the Crimean war?",
+    "reference_answer": "Napoleon III",
+    "context": "Napoleon III, since the Crimean War Britain's closest ally, visited London in April 1855, and from 17 to 28 August the same year Victoria and Albert returned the visit. Napoleon III met the couple at Dunkirk and accompanied them to Paris. They visited the Exposition Universelle (a successor to Albert's 1851 brainchild the Great Exhibition) and Napoleon I's tomb at Les Invalides (to which his remains had only been returned in 1840), and were guests of honour at a 1,200-guest ball at the Palace of Versailles."
+  },
+  {
+    "id": "56de494dcffd8e1900b4b796",
+    "question": "On which continent are all 22 of the low development countries located?",
+    "reference_answer": "Africa",
+    "context": "A HDI below 0.5 is considered to represent \"low development\". All 22 countries in that category are located in Africa. The highest-scoring Sub-Saharan countries, Gabon and South Africa, are ranked 119th and 121st, respectively. Nine countries departed from this category this year and joined the \"medium development\" group."
+  },
+  {
+    "id": "570c4f18fed7b91900d45895",
+    "question": "With Franco's dictatorship over, to what did Barcelona change their name ?",
+    "reference_answer": "Futbol Club Barcelona",
+    "context": "The 1960s were less successful for the club, with Real Madrid monopolising La Liga. The completion of the Camp Nou, finished in 1957, meant the club had little money to spend on new players. The 1960s saw the emergence of Josep Maria Fusté and Carles Rexach, and the club won the Copa del Generalísimo in 1963 and the Fairs Cup in 1966. Barcelona restored some pride by beating Real Madrid 1–0 in the 1968 Copa del Generalísimo final at the Bernabéu in front of Franco, with coach Salvador Artigas, a former republican pilot in the civil war. With the end of Franco's dictatorship in 1974, the club changed its official name back to Futbol Club Barcelona and reverted the crest to its original design, including the original letters once again."
+  },
+  {
+    "id": "5733f0354776f41900661564",
+    "question": "How does La Liga sell its broadcasting rights?",
+    "reference_answer": "individually",
+    "context": "The Premier League sells its television rights on a collective basis. This is in contrast to some other European Leagues, including La Liga, in which each club sells its rights individually, leading to a much higher share of the total income going to the top few clubs. The money is divided into three parts: half is divided equally between the clubs; one quarter is awarded on a merit basis based on final league position, the top club getting twenty times as much as the bottom club, and equal steps all the way down the table; the final quarter is paid out as facilities fees for games that are shown on television, with the top clubs generally receiving the largest shares of this. The income from overseas rights is divided equally between the twenty clubs."
+  },
+  {
+    "id": "57265974dd62a815002e8267",
+    "question": "What type of company was Napster?",
+    "reference_answer": "file-sharing",
+    "context": "The growth of the Internet, and particularly distributed search engines like Kazaa and Gnutella, have represented a challenge for copyright policy. The Recording Industry Association of America, in particular, has been on the front lines of the fight against copyright infringement, which the industry calls \"piracy\". The industry has had victories against some services, including a highly publicized case against the file-sharing company Napster, and some people have been prosecuted for sharing files in violation of copyright. The electronic age has seen an increase in the attempt to use software-based digital rights management tools to restrict the copying and use of digitally based works. Laws such as the Digital Millennium Copyright Act have been enacted, that use criminal law to prevent any circumvention of software used to enforce digital rights management systems. Equivalent provisions, to prevent circumvention of copyright protection have existed in EU for some time, and are being expanded in, for example, Article 6 and 7 the Copyright Directive. Other examples are Article 7 of the Software Directive of 1991 (91/250/EEC), and the Conditional Access Directive of 1998 (98/84/EEC). This can hinder legal uses, affecting public domain works, limitations and exceptions to copyright, or uses allowed by the copyright holder. Some copyleft licenses, like GNU GPL 3, are designed to counter that. Laws may permit circumvention under specific conditions like when it is necessary to achieve interoperability with the circumventor's program, or for accessibility reasons; however, distribution of circumvention tools or instructions may be illegal."
+  },
+  {
+    "id": "570c29ffec8fbc190045bcec",
+    "question": "Who's library records did the FBI look into?",
+    "reference_answer": "those who are suspected of terrorism",
+    "context": "The USA PATRIOT Act increased the powers allotted to the FBI, especially in wiretapping and monitoring of Internet activity. One of the most controversial provisions of the act is the so-called sneak and peek provision, granting the FBI powers to search a house while the residents are away, and not requiring them to notify the residents for several weeks afterwards. Under the PATRIOT Act's provisions, the FBI also resumed inquiring into the library records of those who are suspected of terrorism (something it had supposedly not done since the 1970s)."
+  },
+  {
+    "id": "573444a1879d6814001ca440",
+    "question": "When will Mercy Street first be shown on television?",
+    "reference_answer": "Winter 2016",
+    "context": "Additionally, Richmond is gaining attention from the film and television industry, with several high-profile films shot in the metro region in the past few years, including the major motion picture Lincoln which led to Daniel Day-Lewis's third Oscar, Killing Kennedy with Rob Lowe, airing on the National Geographic Channel and Turn, starring Jamie Bell and airing on AMC. In 2015 Richmond will be the main filming location for the upcoming PBS drama series Mercy Street, which will premiere in Winter 2016. Several organizations, including the Virginia Film Office and the Virginia Production Alliance, along with events like the Richmond International Film Festival and French Film Festival, continue to put draw supporters of film and media to the region."
+  },
+  {
+    "id": "572a93e6f75d5e190021fb73",
+    "question": "What was the name of the first settlement in the area?",
+    "reference_answer": "Fort Nassau",
+    "context": "Europeans came to the Delaware Valley in the early 17th century, with the first settlements founded by the Dutch, who in 1623 built Fort Nassau on the Delaware River opposite the Schuylkill River in what is now Brooklawn, New Jersey. The Dutch considered the entire Delaware River valley to be part of their New Netherland colony. In 1638, Swedish settlers led by renegade Dutch established the colony of New Sweden at Fort Christina (present day Wilmington, Delaware) and quickly spread out in the valley. In 1644, New Sweden supported the Susquehannocks in their military defeat of the English colony of Maryland. In 1648, the Dutch built Fort Beversreede on the west bank of the Delaware, south of the Schuylkill near the present-day Eastwick section of Philadelphia, to reassert their dominion over the area. The Swedes responded by building Fort Nya Korsholm, named New Korsholm after a town that is now in Finland. In 1655, a Dutch military campaign led by New Netherland Director-General Peter Stuyvesant took control of the Swedish colony, ending its claim to independence, although the Swedish and Finnish settlers continued to have their own militia, religion, and court, and to enjoy substantial autonomy under the Dutch. The English conquered the New Netherland colony in 1664, but the situation did not really change until 1682, when the area was included in William Penn's charter for Pennsylvania."
+  },
+  {
+    "id": "57277029dd62a815002e9ce2",
+    "question": "In what year did Emperor Kanmu die?",
+    "reference_answer": "806",
+    "context": "Following Kammu's death in 806 and a succession struggle among his sons, two new offices were established in an effort to adjust the Taika-Taihō administrative structure. Through the new Emperor's Private Office, the emperor could issue administrative edicts more directly and with more self-assurance than before. The new Metropolitan Police Board replaced the largely ceremonial imperial guard units. While these two offices strengthened the emperor's position temporarily, soon they and other Chinese-style structures were bypassed in the developing state. In 838 the end of the imperial-sanctioned missions to Tang China, which had begun in 630, marked the effective end of Chinese influence. Tang China was in a state of decline, and Chinese Buddhists were severely persecuted, undermining Japanese respect for Chinese institutions. Japan began to turn inward."
+  },
+  {
+    "id": "573281b0b3a91d1900202de6",
+    "question": "Who felt that looking to these ancient documents for new ideas was not the way to mover forward?",
+    "reference_answer": "A. C. Crombie",
+    "context": "Better acquaintance with Greek and Roman technical writings also influenced the development of European science (see the history of science in the Renaissance). This was despite what A. C. Crombie (viewing the Renaissance in the 19th-century manner as a chapter in the heroic March of Progress) calls \"a backwards-looking admiration for antiquity\", in which Platonism stood in opposition to the Aristotelian concentration on the observable properties of the physical world. But Renaissance humanists, who considered themselves as restoring the glory and nobility of antiquity, had no interest in scientific innovation. However, by the mid-to-late 16th century, even the universities, though still dominated by Scholasticism, began to demand that Aristotle be read in accurate texts edited according to the principles of Renaissance philology, thus setting the stage for Galileo's quarrels with the outmoded habits of Scholasticism."
+  },
+  {
+    "id": "5728baedff5b5019007da593",
+    "question": "Who has to approve the Government of Estonia after it is nominated by the President?",
+    "reference_answer": "parliament",
+    "context": "The Government of Estonia (Estonian: Vabariigi Valitsus) or the executive branch is formed by the Prime Minister of Estonia, nominated by the president and approved by the parliament. The government exercises executive power pursuant to the Constitution of Estonia and the laws of the Republic of Estonia and consists of twelve ministers, including the Prime Minister. The Prime Minister also has the right to appoint other ministers and assign them a subject to deal with. These are ministers without portfolio — they don't have a ministry to control."
+  },
+  {
+    "id": "56f8c95e9b226e1400dd0ff7",
+    "question": "When was Vieira, a former president, deposed?",
+    "reference_answer": "1999",
+    "context": "In June 2005, presidential elections were held for the first time since the coup that deposed Ialá. Ialá returned as the candidate for the PRS, claiming to be the legitimate president of the country, but the election was won by former president João Bernardo Vieira, deposed in the 1999 coup. Vieira beat Malam Bacai Sanhá in a runoff election. Sanhá initially refused to concede, claiming that tampering and electoral fraud occurred in two constituencies including the capital, Bissau."
+  },
+  {
+    "id": "572632a1ec44d21400f3dc27",
+    "question": "Where did Victoria and her family go to for safety during the revolutionary scare of April 1848?",
+    "reference_answer": "Osborne House, a private estate on the Isle of Wight",
+    "context": "Internationally, Victoria took a keen interest in the improvement of relations between France and Britain. She made and hosted several visits between the British royal family and the House of Orleans, who were related by marriage through the Coburgs. In 1843 and 1845, she and Albert stayed with King Louis Philippe I at château d'Eu in Normandy; she was the first British or English monarch to visit a French one since the meeting of Henry VIII of England and Francis I of France on the Field of the Cloth of Gold in 1520. When Louis Philippe made a reciprocal trip in 1844, he became the first French king to visit a British sovereign. Louis Philippe was deposed in the revolutions of 1848, and fled to exile in England. At the height of a revolutionary scare in the United Kingdom in April 1848, Victoria and her family left London for the greater safety of Osborne House, a private estate on the Isle of Wight that they had purchased in 1845 and redeveloped. Demonstrations by Chartists and Irish nationalists failed to attract widespread support, and the scare died down without any major disturbances. Victoria's first visit to Ireland in 1849 was a public relations success, but it had no lasting impact or effect on the growth of Irish nationalism."
+  },
+  {
+    "id": "56f8c57f9e9bad19000a0475",
+    "question": "Where was Horace-Benedict de Saussure born?",
+    "reference_answer": "Geneva",
+    "context": "Conrad Gessner was the first naturalist to ascend the mountains in the 16th century, to study them, writing that in the mountains he found the \"theatre of the Lord\". By the 19th century more naturalists began to arrive to explore, study and conquer the high peaks; they were followed by artists, writers and painters. Two men who first explored the regions of ice and snow were Horace-Bénédict de Saussure (1740–1799) in the Pennine Alps, and the Benedictine monk of Disentis Placidus a Spescha (1752–1833). Born in Geneva, Saussure was enamored with the mountains from an early age; he left a law career to become a naturalist and spent many years trekking through the Bernese Oberland, the Savoy, the Piedmont and Valais, studying the glaciers and the geology, as he became an early proponent of the theory of rock upheaval. Saussure, in 1787, was a member of the third ascent of Mont Blanc—today the summits of all the peaks have been climbed."
+  },
+  {
+    "id": "57108592b654c5140001f94f",
+    "question": "Kant's work continued to shape German thought and European philosophy well into what century?",
+    "reference_answer": "20th",
+    "context": "Immanuel Kant (1724–1804) tried to reconcile rationalism and religious belief, individual freedom and political authority, as well as map out a view of the public sphere through private and public reason. Kant's work continued to shape German thought, and indeed all of European philosophy, well into the 20th century. Mary Wollstonecraft was one of England's earliest feminist philosophers. She argued for a society based on reason, and that women, as well as men, should be treated as rational beings. She is best known for her work A Vindication of the Rights of Woman (1791)."
+  },
+  {
+    "id": "572fa1f9a23a5019007fc7ea",
+    "question": "What type of bacteria is surrounded by a capsule?",
+    "reference_answer": "Filamentous bacteria",
+    "context": "Many bacterial species exist simply as single cells, others associate in characteristic patterns: Neisseria form diploids (pairs), Streptococcus form chains, and Staphylococcus group together in \"bunch of grapes\" clusters. Bacteria can also be elongated to form filaments, for example the Actinobacteria. Filamentous bacteria are often surrounded by a sheath that contains many individual cells. Certain types, such as species of the genus Nocardia, even form complex, branched filaments, similar in appearance to fungal mycelia."
+  },
+  {
+    "id": "572ebb02cb0c0d14000f14de",
+    "question": "What description of the writing in the Quran highlights its poetic aspect?",
+    "reference_answer": "rhymed prose",
+    "context": "The language of the Quran has been described as \"rhymed prose\" as it partakes of both poetry and prose; however, this description runs the risk of failing to convey the rhythmic quality of Quranic language, which is more poetic in some parts and more prose-like in others. Rhyme, while found throughout the Quran, is conspicuous in many of the earlier Meccan suras, in which relatively short verses throw the rhyming words into prominence. The effectiveness of such a form is evident for instance in Sura 81, and there can be no doubt that these passages impressed the conscience of the hearers. Frequently a change of rhyme from one set of verses to another signals a change in the subject of discussion. Later sections also preserve this form but the style is more expository."
+  },
+  {
+    "id": "571b44c232177014007ea05c",
+    "question": "What is the common word is used to describe the combination of tar and macadam?",
+    "reference_answer": "tarmac",
+    "context": "Asphalt/bitumen can sometimes be confused with \"coal tar\", which is a visually similar black, thermoplastic material produced by the destructive distillation of coal. During the early and mid-20th century when town gas was produced, coal tar was a readily available byproduct and extensively used as the binder for road aggregates. The addition of tar to macadam roads led to the word tarmac, which is now used in common parlance to refer to road-making materials. However, since the 1970s, when natural gas succeeded town gas, asphalt/bitumen has completely overtaken the use of coal tar in these applications. Other examples of this confusion include the La Brea Tar Pits and the Canadian oil sands, both of which actually contain natural bitumen rather than tar. Pitch is another term sometimes used at times to refer to asphalt/bitumen, as in Pitch Lake."
+  },
+  {
+    "id": "573360a4d058e614000b5987",
+    "question": "What observation did Whitehead make about life?",
+    "reference_answer": "\"life is comparatively deficient in survival value.\"",
+    "context": "Whitehead makes the startling observation that \"life is comparatively deficient in survival value.\" If humans can only exist for about a hundred years, and rocks for eight hundred million, then one is forced to ask why complex organisms ever evolved in the first place; as Whitehead humorously notes, \"they certainly did not appear because they were better at that game than the rocks around them.\" He then observes that the mark of higher forms of life is that they are actively engaged in modifying their environment, an activity which he theorizes is directed toward the three-fold goal of living, living well, and living better. In other words, Whitehead sees life as directed toward the purpose of increasing its own satisfaction. Without such a goal, he sees the rise of life as totally unintelligible."
+  },
+  {
+    "id": "5727e2e12ca10214002d98a4",
+    "question": "What is noticably different between Northwestern's North and South Campuses?",
+    "reference_answer": "atmospheres",
+    "context": "Northwestern's Evanston campus, where the undergraduate schools, the Graduate School, and the Kellogg School of Management are located, runs north-south from Lincoln Avenue to Clark Street west of Lake Michigan along Sheridan Road. North and South Campuses have noticeably different atmospheres, owing to the predominance of Science and Athletics in the one and Humanities and Arts in the other. North Campus is home to the fraternity quads, the Henry Crown Sports Pavilion and Norris Aquatics Center and other athletic facilities, the Technological Institute, Dearborn Observatory, and other science-related buildings including Patrick G. and Shirley W. Ryan Hall for Nanofabrication and Molecular Self-Assembly, and the Ford Motor Company Engineering Design Center. South Campus is home to the University's humanities buildings, Pick-Staiger Concert Hall and other music buildings, the Mary and Leigh Block Museum of Art, and the sorority quads. In the 1960s, the University created an additional 84 acres (34.0 ha) by means of a lakefill in Lake Michigan. Among some of the buildings located on these broad new acres are University Library, Norris University Center (the student union), and Pick-Staiger Concert Hall."
+  },
+  {
+    "id": "57332e96d058e614000b5770",
+    "question": "What was Whitehead's criticism of the use of inert ideas in education?",
+    "reference_answer": "\"education with inert ideas is not only useless: it is, above all things, harmful.\"",
+    "context": "Whitehead's most complete work on education is the 1929 book The Aims of Education and Other Essays, which collected numerous essays and addresses by Whitehead on the subject published between 1912 and 1927. The essay from which Aims of Education derived its name was delivered as an address in 1916 when Whitehead was president of the London Branch of the Mathematical Association. In it, he cautioned against the teaching of what he called \"inert ideas\" – ideas that are disconnected scraps of information, with no application to real life or culture. He opined that \"education with inert ideas is not only useless: it is, above all things, harmful.\""
+  },
+  {
+    "id": "572815a13acd2414000df41d",
+    "question": "What happened to Georgian politics as a result of the attack?",
+    "reference_answer": "radicalized",
+    "context": "On April 7, 1989, Soviet troops and armored personnel carriers were sent to Tbilisi after more than 100,000 people protested in front of Communist Party headquarters with banners calling for Georgia to secede from the Soviet Union and for Abkhazia to be fully integrated into Georgia. On April 9, 1989, troops attacked the demonstrators; some 20 people were killed and more than 200 wounded. This event radicalized Georgian politics, prompting many to conclude that independence was preferable to continued Soviet rule. On April 14, Gorbachev removed Jumber Patiashvili as First Secretary of the Georgian Communist Party and replaced him with former Georgian KGB chief Givi Gumbaridze."
+  },
+  {
+    "id": "5726f4505951b619008f8359",
+    "question": "In what year did the Russians leave Wallachia and Moldavia?",
+    "reference_answer": "1854",
+    "context": "The Russians evacuated Wallachia and Moldavia in late July 1854. With the evacuation of the Danubian Principalities, the immediate cause of war was withdrawn and the war might have ended at this time.:192 However, war fever among the public in both the UK and France had been whipped up by the press in both countries to the degree that politicians found it untenable to propose ending the war at this point. Indeed, the coalition government of George Hamilton-Gordon, 4th Earl of Aberdeen fell on 30 January 1855 on a no-confidence vote as Parliament voted to appoint a committee to investigate mismanagement of the war.:311"
+  },
+  {
+    "id": "570cd0bbb3d812140066d282",
+    "question": "What type of advantage did Intel's Pentium over Macintosh systems in the 1990's?",
+    "reference_answer": "performance",
+    "context": "The Macintosh, however, was expensive, which hindered its ability to be competitive in a market already dominated by the Commodore 64 for consumers, as well as the IBM Personal Computer and its accompanying clone market for businesses. Macintosh systems still found success in education and desktop publishing and kept Apple as the second-largest PC manufacturer for the next decade. In the 1990s, improvements in the rival Wintel platform, notably with the introduction of Windows 3.0, then Windows 95, gradually took market share from the more expensive Macintosh systems. The performance advantage of 68000-based Macintosh systems was eroded by Intel's Pentium, and in 1994 Apple was relegated to third place as Compaq became the top PC manufacturer. Even after a transition to the superior PowerPC-based Power Macintosh (later renamed the PowerMac, in line with the PowerBook series) line in 1994, the falling prices of commodity PC components and the release of Windows 95 saw the Macintosh user base decline."
+  },
+  {
+    "id": "56f88e93a6d7ea1400e17758",
+    "question": "When was the first female ascent on Mont Blanc?",
+    "reference_answer": "1819",
+    "context": "The first British Mont Blanc ascent was in 1788; the first female ascent in 1819. By the mid-1850s Swiss mountaineers had ascended most of the peaks and were eagerly sought as mountain guides. Edward Whymper reached the top of the Matterhorn in 1865 (after seven attempts), and in 1938 the last of the six great north faces of the Alps was climbed with the first ascent of the Eiger Nordwand (north face of the Eiger)."
+  },
+  {
+    "id": "572c8173dfb02c14005c6b82",
+    "question": "Which political party did the majority of conservative Tennessee voters support in the early 20th century?",
+    "reference_answer": "Democratic",
+    "context": "In 2002, businessman Phil Bredesen was elected as the 48th governor. Also in 2002, Tennessee amended the state constitution to allow for the establishment of a lottery. Tennessee's Bob Corker was the only freshman Republican elected to the United States Senate in the 2006 midterm elections. The state constitution was amended to reject same-sex marriage. In January 2007, Ron Ramsey became the first Republican elected as Speaker of the State Senate since Reconstruction, as a result of the realignment of the Democratic and Republican parties in the South since the late 20th century, with Republicans now elected by conservative voters, who previously had supported Democrats."
+  },
+  {
+    "id": "572a213aaf94a219006aa81d",
+    "question": "Who possibly created the earliest system of writing?",
+    "reference_answer": "The Vinča culture",
+    "context": "In southeast Europe agrarian societies first appeared in the 7th millennium BC, attested by one of the earliest farming sites of Europe, discovered in Vashtëmi, southeastern Albania and dating back to 6,500 BC. Anthropomorphic figurines have been found in the Balkans from 6000 BC, and in Central Europe by c. 5800 BC (La Hoguette). Among the earliest cultural complexes of this area are the Sesklo culture in Thessaly, which later expanded in the Balkans giving rise to Starčevo-Körös (Cris), Linearbandkeramik, and Vinča. Through a combination of cultural diffusion and migration of peoples, the Neolithic traditions spread west and northwards to reach northwestern Europe by around 4500 BC. The Vinča culture may have created the earliest system of writing, the Vinča signs, though archaeologist Shan Winn believes they most likely represented pictograms and ideograms rather than a truly developed form of writing. The Cucuteni-Trypillian culture built enormous settlements in Romania, Moldova and Ukraine from 5300 to 2300 BC. The megalithic temple complexes of Ġgantija on the Mediterranean island of Gozo (in the Maltese archipelago) and of Mnajdra (Malta) are notable for their gigantic Neolithic structures, the oldest of which date back to c. 3600 BC. The Hypogeum of Ħal-Saflieni, Paola, Malta, is a subterranean structure excavated c. 2500 BC; originally a sanctuary, it became a necropolis, the only prehistoric underground temple in the world, and showing a degree of artistry in stone sculpture unique in prehistory to the Maltese islands. After 2500 BC, the Maltese Islands were depopulated for several decades until the arrival of a new influx of Bronze Age immigrants, a culture that cremated its dead and introduced smaller megalithic structures called dolmens to Malta. In most cases there are small chambers here, with the cover made of a large slab placed on upright stones. They are claimed to belong to a population certainly different from that which built the previous megalithic temples. It is presumed the population arrived from Sicily because of the similarity of Maltese dolmens to some small constructions found in the largest island of the Mediterranean sea."
+  },
+  {
+    "id": "56e1a620cd28a01900c67a5c",
+    "question": "What oxide materials use hydrogen as an electron donor?",
+    "reference_answer": "ZnO, SnO2, CdO, MgO, ZrO2, HfO2, La2O3, Y2O3, TiO2, SrTiO3, LaAlO3, SiO2, Al2O3, ZrSiO4, HfSiO4, and SrZrO3",
+    "context": "Hydrogen is employed to saturate broken (\"dangling\") bonds of amorphous silicon and amorphous carbon that helps stabilizing material properties. It is also a potential electron donor in various oxide materials, including ZnO, SnO2, CdO, MgO, ZrO2, HfO2, La2O3, Y2O3, TiO2, SrTiO3, LaAlO3, SiO2, Al2O3, ZrSiO4, HfSiO4, and SrZrO3."
+  },
+  {
+    "id": "56d38d5a59d6e41400146747",
+    "question": "What company has a them park attraction known as The American Idol Experience? ",
+    "reference_answer": "The Walt Disney Company",
+    "context": "On February 14, 2009, The Walt Disney Company debuted \"The American Idol Experience\" at its Disney's Hollywood Studios theme park at the Walt Disney World Resort in Florida. In this live production, co-produced by 19 Entertainment, park guests chose from a list of songs and auditioned privately for Disney cast members. Those selected then performed on a stage in a 1000-seat theater replicating the Idol set. Three judges, whose mannerisms and style mimicked those of the real Idol judges, critiqued the performances. Audience members then voted for their favorite performer. There were several preliminary-round shows during the day that culminated in a \"finals\" show in the evening where one of the winners of the previous rounds that day was selected as the overall winner. The winner of the finals show received a \"Dream Ticket\" that granted them front-of-the-line privileges at any future American Idol audition. The attraction closed on August 30, 2014."
+  },
+  {
+    "id": "56e7828337bdd419002c4061",
+    "question": "in what year were the islands first sighted?",
+    "reference_answer": "1506",
+    "context": "The islands were first sighted in 1506 by Portuguese explorer Tristão da Cunha; rough seas prevented a landing. He named the main island after himself, Ilha de Tristão da Cunha, which was anglicised from its earliest mention on British Admiralty charts to Tristan da Cunha Island. Some sources state that the Portuguese made the first landing in 1520, when the Lás Rafael captained by Ruy Vaz Pereira called at Tristan for water. The first undisputed landing was made in 1643 by the crew of the Heemstede, captained by Claes Gerritsz Bierenbroodspot."
+  },
+  {
+    "id": "56fab555f34c681400b0c11e",
+    "question": "1080i, 1080p, and 720p are often used on what kind of disc. ",
+    "reference_answer": "Blu-ray",
+    "context": "Non-cinematic HDTV video recordings intended for broadcast are typically recorded either in 720p or 1080i format as determined by the broadcaster. 720p is commonly used for Internet distribution of high-definition video, because most computer monitors operate in progressive-scan mode. 720p also imposes less strenuous storage and decoding requirements compared to both 1080i and 1080p. 1080p/24, 1080i/30, 1080i/25, and 720p/30 is most often used on Blu-ray Disc."
+  },
+  {
+    "id": "5732003be99e3014001e6432",
+    "question": "Who takes over as Speaker if the minority party gains control of the house?",
+    "reference_answer": "Minority Leader is usually the party's top choice for Speaker",
+    "context": "The current Minority Leader Nancy Pelosi, of the United States House of Representatives serves as floor leader of the opposition party, and is the counterpart to the Majority Leader. Unlike the Majority Leader, the Minority Leader is on the ballot for Speaker of the House during the convening of the Congress. If the Minority Leader's party takes control of the House, and the party officers are all re-elected to their seats, the Minority Leader is usually the party's top choice for Speaker for the next Congress, while the Minority Whip is typically in line to become Majority Leader. The Minority Leader usually meets with the Majority Leader and the Speaker to discuss agreements on controversial issues."
+  },
+  {
+    "id": "56fb7fc38ddada1400cd648a",
+    "question": "What ancient philosopher was rediscovered, leading to a revival of philosophy?",
+    "reference_answer": "Aristotle",
+    "context": "During the 11th century, developments in philosophy and theology led to increased intellectual activity. There was debate between the realists and the nominalists over the concept of \"universals\". Philosophical discourse was stimulated by the rediscovery of Aristotle and his emphasis on empiricism and rationalism. Scholars such as Peter Abelard (d. 1142) and Peter Lombard (d. 1164) introduced Aristotelian logic into theology. In the late 11th and early 12th centuries cathedral schools spread throughout Western Europe, signalling the shift of learning from monasteries to cathedrals and towns. Cathedral schools were in turn replaced by the universities established in major European cities. Philosophy and theology fused in scholasticism, an attempt by 12th- and 13th-century scholars to reconcile authoritative texts, most notably Aristotle and the Bible. This movement tried to employ a systemic approach to truth and reason and culminated in the thought of Thomas Aquinas (d. 1274), who wrote the Summa Theologica, or Summary of Theology."
+  },
+  {
+    "id": "572817584b864d1900164462",
+    "question": "What statutory policy minimizes outward expansion of urban London?",
+    "reference_answer": "the Metropolitan Green Belt",
+    "context": "Outward urban expansion is now prevented by the Metropolitan Green Belt, although the built-up area extends beyond the boundary in places, resulting in a separately defined Greater London Urban Area. Beyond this is the vast London commuter belt. Greater London is split for some purposes into Inner London and Outer London. The city is split by the River Thames into North and South, with an informal central London area in its interior. The coordinates of the nominal centre of London, traditionally considered to be the original Eleanor Cross at Charing Cross near the junction of Trafalgar Square and Whitehall, are approximately 51°30′26″N 00°07′39″W﻿ / ﻿51.50722°N 0.12750°W﻿ / 51.50722; -0.12750."
+  },
+  {
+    "id": "5730bc432461fd1900a9d022",
+    "question": "What was explained by the man  Giovanni Maria Mastai-Ferretti who later became leader of the Holy Roman Church ?",
+    "reference_answer": "dogma in Ineffabilis Deus, Pope Pius IX explicitly affirmed that Mary was redeemed in a manner more sublime",
+    "context": "Another misunderstanding is that, by her immaculate conception, Mary did not need a saviour. When defining the dogma in Ineffabilis Deus, Pope Pius IX explicitly affirmed that Mary was redeemed in a manner more sublime. He stated that Mary, rather than being cleansed after sin, was completely prevented from contracting Original Sin in view of the foreseen merits of Jesus Christ, the Savior of the human race. In Luke 1:47, Mary proclaims: \"My spirit has rejoiced in God my Saviour.\" This is referred to as Mary's pre-redemption by Christ. Since the Second Council of Orange against semi-pelagianism, the Catholic Church has taught that even had man never sinned in the Garden of Eden and was sinless, he would still require God's grace to remain sinless."
+  },
+  {
+    "id": "56dfb498231d4119001abc91",
+    "question": "Are all CFLs suitable for dimming?",
+    "reference_answer": "not",
+    "context": "Compact fluorescent lamps (aka 'CFLs') use less power to supply the same amount of light as an incandescent lamp, however they contain mercury which is a dispose hazard. Due to the ability to reduce electric consumption, many organizations have undertaken measures to encourage the adoption of CFLs. Some electric utilities and local governments have subsidized CFLs or provided them free to customers as a means of reducing electric demand. For a given light output, CFLs use between one fifth and one quarter of the power of an equivalent incandescent lamp. One of the simplest and quickest ways for a household or business to become more energy efficient is to adopt CFLs as the main lamp source, as suggested by the Alliance for Climate Protection. Unlike incandescent lamps CFL's need a little time to 'warm up' and reach full brightness. Care should be taken when selecting CFL's because not all of them are suitable for dimming."
+  },
+  {
+    "id": "572975a46aef051400154f38",
+    "question": "What is the name of the district nearing the harbor of the city?",
+    "reference_answer": "Long Wharf",
+    "context": "The city has many distinct neighborhoods. In addition to Downtown, centered on the central business district and the Green, are the following neighborhoods: the west central neighborhoods of Dixwell and Dwight; the southern neighborhoods of The Hill, historic water-front City Point (or Oyster Point), and the harborside district of Long Wharf; the western neighborhoods of Edgewood, West River, Westville, Amity, and West Rock-Westhills; East Rock, Cedar Hill, Prospect Hill, and Newhallville in the northern side of town; the east central neighborhoods of Mill River and Wooster Square, an Italian-American neighborhood; Fair Haven, an immigrant community located between the Mill and Quinnipiac rivers; Quinnipiac Meadows and Fair Haven Heights across the Quinnipiac River; and facing the eastern side of the harbor, The Annex and East Shore (or Morris Cove)."
+  },
+  {
+    "id": "572749b4708984140094dbc4",
+    "question": "What was a negative effect of affirmative action according to Richard Sander?",
+    "reference_answer": "high dropout rates",
+    "context": "Richard Sander claims that by artificially elevating minority students into schools they otherwise would not be capable of attending, this discourages them and tends to engender failure and high dropout rates for these students. For example, about half of black college students rank in the bottom 20 percent of their classes, black law school graduates are four times as likely to fail bar exams as are whites, and interracial friendships are more likely to form among students with relatively similar levels of academic preparation; thus, blacks and Hispanics are more socially integrated on campuses where they are less academically mismatched. He claims that the supposed \"beneficiaries\" of affirmative action – minorities – do not actually benefit and rather are harmed by the policy. Sander's claims have been disputed, and his empirical analyses have been subject to substantial criticism. A group including some of the country's lead statistical methodologists told the Supreme Court that Sander's analyses were sufficiently flawed that the Court would be wise to ignore them entirely. At the same time many scholars have found that minorities gain substantially from affirmative action."
+  },
+  {
+    "id": "573131d905b4da19006bce7e",
+    "question": "What percentage of the Tuvalu coral has become bleached?",
+    "reference_answer": "80 per cent",
+    "context": "The reefs at Funafuti have suffered damage, with 80 per cent of the coral becoming bleached as a consequence of the increase in ocean temperatures and ocean acidification. The coral bleaching, which includes staghorn corals, is attributed to the increase in water temperature that occurred during the El Niños that occurred from 1998–2000 and from 2000–2001. A reef restoration project has investigated reef restoration techniques; and researchers from Japan have investigated rebuilding the coral reefs through the introduction of foraminifera. The project of the Japan International Cooperation Agency is designed to increase the resilience of the Tuvalu coast against sea level rise through ecosystem rehabilitation and regeneration and through support for sand production."
+  },
+  {
+    "id": "572910671d0469140077900b",
+    "question": "What are sweeps?",
+    "reference_answer": "major geographic patterns",
+    "context": "Coop et al. (2009) found \"a selected allele that strongly differentiates the French from both the Yoruba and Han could be strongly clinal across Europe, or at high frequency in Europe and absent elsewhere, or follow any other distribution according to the geographic nature of the selective pressure. However, we see that the global geographic distributions of these putatively selected alleles are largely determined simply by their frequencies in Yoruba, French and Han (Figure 3). The global distributions fall into three major geographic patterns that we interpret as non-African sweeps, west Eurasian sweeps and East Asian sweeps, respectively.\""
+  },
+  {
+    "id": "57300a06b2c2fd140056878c",
+    "question": "Charleston and Berkeley is combined with what other county to form a metropolitan statistical area?",
+    "reference_answer": "Dorchester",
+    "context": "The Charleston-North Charleston-Summerville Metropolitan Statistical Area consists of three counties: Charleston, Berkeley, and Dorchester. As of the 2013 U.S. Census, the metropolitan statistical area had a total population of 712,239 people. North Charleston is the second-largest city in the Charleston-North Charleston-Summerville Metropolitan Statistical Area and ranks as the third-largest city in the state; Mount Pleasant and Summerville are the next-largest cities. These cities combined with other incorporated and unincorporated areas along with the city of Charleston form the Charleston-North Charleston Urban Area with a population of 548,404 as of 2010. The metropolitan statistical area also includes a separate and much smaller urban area within Berkeley County, Moncks Corner (with a 2000 population of 9,123)."
+  },
+  {
+    "id": "571ae5e132177014007e9fb6",
+    "question": "Who convinced Valens to let him return to Alexandria?",
+    "reference_answer": "local authorities",
+    "context": "Two years later, the Emperor Valens, who favored the Arian position, in his turn exiled Athanasius. This time however, Athanasius simply left for the outskirts of Alexandria, where he stayed for only a few months before the local authorities convinced Valens to retract his order of exile. Some early reports state that Athanasius spent this period of exile at his family's ancestral tomb in a Christian cemetery. It was during this period, the final exile, that he is said to have spent four months in hiding in his father's tomb. (Soz., \"Hist. Eccl.\", VI, xii; Soc., \"Hist. Eccl.\", IV, xii)."
+  },
+  {
+    "id": "572fe109a23a5019007fcace",
+    "question": "What LLM degree programs are offered by the Washington University School of Law?",
+    "reference_answer": "LLM in Intellectual Property and Technology Law, an LLM in Taxation, an LLM in US Law for Foreign Lawyers",
+    "context": "Washington University School of Law offers joint-degree programs with the Olin Business School, the Graduate School of Arts and Sciences, the School of Medicine, and the School of Social Work. It also offers an LLM in Intellectual Property and Technology Law, an LLM in Taxation, an LLM in US Law for Foreign Lawyers, a Master of Juridical Studies (MJS), and a Juris Scientiae Doctoris (JSD). The law school offers 3 semesters of courses in the Spring, Summer, and Fall, and requires at least 85 hours of coursework for the JD."
+  },
+  {
+    "id": "56ccd5bc62d2951400fa64c6",
+    "question": "What years did the Qing dynasty rule?",
+    "reference_answer": "1644–1912",
+    "context": "According to the official Twenty-Four Histories, the History of Ming compiled in 1739 by the subsequent Qing dynasty (1644–1912), the Ming dynasty established the \"É-Lì-Sī Army-Civilian Marshal Office\" (Chinese: 俄力思軍民元帥府) in western Tibet and installed the \"Ü-Tsang Itinerant High Commandery\" and \"Amdo-Kham Itinerant High Commandery\" to administer Kham. The Mingshi states that administrative offices were set up under these high commanderies, including one Itinerant Commandery, three Pacification Commissioner's Offices, six Expedition Commissioner's Offices, four Wanhu offices (myriarchies, in command of 10,000 households each) and seventeen Qianhu offices (chiliarchies, each in command of 1,000 households)."
+  },
+  {
+    "id": "56e7a1bb00c9c71400d77439",
+    "question": "Along with the New Orleans VooDoo, Kansas City Brigade, Philadelphia Soul and Georgia Force, what former team returned for the 2011 season?",
+    "reference_answer": "San Jose SaberCats",
+    "context": "For the 2011 season, the Philadelphia Soul, Kansas City Brigade, San Jose SaberCats, New Orleans VooDoo, and the Georgia Force returned to the AFL after having last played in 2008. However, the Grand Rapids Rampage, Colorado Crush, Columbus Destroyers, Los Angeles Avengers, and the New York Dragons did not return. The league added one expansion team, the Pittsburgh Power. Former Pittsburgh Steelers wide receiver Lynn Swann was one of the team's owners. It was the first time the AFL returned to Pittsburgh since the Pittsburgh Gladiators were an original franchise in 1987 before becoming the Tampa Bay Storm. The Brigade changed its name to the Command, becoming the Kansas City Command. Even though they were returning teams, the Bossier–Shreveport Battle Wings moved to New Orleans as the Voodoo, the identity formerly owned by New Orleans Saints owner Tom Benson. The Alabama Vipers moved to Duluth, Georgia to become the new Georgia Force (the earlier franchise of that name being a continuation of the first Nashville Kats franchise). On October 25, 2010 the Oklahoma City Yard Dawgz did not return. The Milwaukee Iron also changed names to the Milwaukee Mustangs, the name of Milwaukee's original AFL team that had existed from 1994 to 2001."
+  },
+  {
+    "id": "572f69a8947a6a140053c92a",
+    "question": "What type of title could be passed down?",
+    "reference_answer": "noble",
+    "context": "Apart from the passing of noble titles or ranks, inheritance practices did not involve primogeniture; each son received an equal share of the family property. Unlike the practice in later dynasties, the father usually sent his adult married sons away with their portions of the family fortune. Daughters received a portion of the family fortune through their marriage dowries, though this was usually much less than the shares of sons. A different distribution of the remainder could be specified in a will, but it is unclear how common this was."
+  },
+  {
+    "id": "572667c7dd62a815002e83d8",
+    "question": "Who escaped Victoria's guards after attempting to fire a shot at her?",
+    "reference_answer": "John Francis",
+    "context": "On 29 May 1842, Victoria was riding in a carriage along The Mall, London, when John Francis aimed a pistol at her but the gun did not fire; he escaped. The following day, Victoria drove the same route, though faster and with a greater escort, in a deliberate attempt to provoke Francis to take a second aim and catch him in the act. As expected, Francis shot at her, but he was seized by plain-clothes policemen, and convicted of high treason. On 3 July, two days after Francis's death sentence was commuted to transportation for life, John William Bean also tried to fire a pistol at the Queen, but it was loaded only with paper and tobacco and had too little charge. Edward Oxford felt that the attempts were encouraged by his acquittal in 1840. Bean was sentenced to 18 months in jail. In a similar attack in 1849, unemployed Irishman William Hamilton fired a powder-filled pistol at Victoria's carriage as it passed along Constitution Hill, London. In 1850, the Queen did sustain injury when she was assaulted by a possibly insane ex-army officer, Robert Pate. As Victoria was riding in a carriage, Pate struck her with his cane, crushing her bonnet and bruising her forehead. Both Hamilton and Pate were sentenced to seven years' transportation."
+  },
+  {
+    "id": "5734061fd058e614000b67ee",
+    "question": "What aerospace companies exist in Portugal?",
+    "reference_answer": "Embraer and OGMA",
+    "context": "Industry is diversified, ranging from automotive (Volkswagen Autoeuropa and Peugeot Citroen), aerospace (Embraer and OGMA), electronics and textiles, to food, chemicals, cement and wood pulp. Volkswagen Group's AutoEuropa motor vehicle assembly plant in Palmela is among the largest foreign direct investment projects in Portugal. Modern non-traditional technology-based industries, such as aerospace, biotechnology and information technology, have been developed in several locations across the country. Alverca, Covilhã, Évora, and Ponte de Sor are the main centres of the Portuguese aerospace industry, which is led by Brazil-based company Embraer and the Portuguese company OGMA. Following the turn of the 21st century, many major biotechnology and information technology industries have been founded, and are concentrated in the metropolitan areas of Lisbon, Porto, Braga, Coimbra and Aveiro.[citation needed]"
+  },
+  {
+    "id": "5726da655951b619008f7fff",
+    "question": "Besides Yale, what other two locations were chosen by Tony Blair for the Tony Blair Faith Foundation's United States Faith and Globalization Initiative?",
+    "reference_answer": "Britain's Durham University and Universiti Teknologi Mara",
+    "context": "In 2009, former British Prime Minister Tony Blair picked Yale as one location – the others are Britain's Durham University and Universiti Teknologi Mara – for the Tony Blair Faith Foundation's United States Faith and Globalization Initiative. As of 2009, former Mexican President Ernesto Zedillo is the director of the Yale Center for the Study of Globalization and teaches an undergraduate seminar, \"Debating Globalization\". As of 2009, former presidential candidate and DNC chair Howard Dean teaches a residential college seminar, \"Understanding Politics and Politicians.\" Also in 2009, an alliance was formed among Yale, University College London, and both schools’ affiliated hospital complexes to conduct research focused on the direct improvement of patient care—a growing field known as translational medicine. President Richard Levin noted that Yale has hundreds of other partnerships across the world, but \"no existing collaboration matches the scale of the new partnership with UCL\"."
+  },
+  {
+    "id": "56e78a5637bdd419002c40e5",
+    "question": "What is the name of the famous mausoleum in Nanjing?",
+    "reference_answer": "Ming Xiaoling Mausoleum",
+    "context": "Besides the city wall, other famous Ming-era structures in the city included the famous Ming Xiaoling Mausoleum and Porcelain Tower, although the latter was destroyed by the Taipings in the 19th century either in order to prevent a hostile faction from using it to observe and shell the city or from superstitious fear of its geomantic properties."
+  },
+  {
+    "id": "572639f638643c19005ad32d",
+    "question": "War was started with the Ottomans when?",
+    "reference_answer": "17 March 1821",
+    "context": "In 1814, a secret organization called the Filiki Eteria (Society of Friends) was founded with the aim of liberating Greece. The Filiki Eteria planned to launch revolution in the Peloponnese, the Danubian Principalities and Constantinople. The first of these revolts began on 6 March 1821 in the Danubian Principalities under the leadership of Alexandros Ypsilantis, but it was soon put down by the Ottomans. The events in the north spurred the Greeks of the Peloponnese into action and on 17 March 1821 the Maniots declared war on the Ottomans."
+  },
+  {
+    "id": "572891a0ff5b5019007da300",
+    "question": "Until what century did the Kabul Shahi dynasties rule the Kabul Valley?",
+    "reference_answer": "9th century",
+    "context": "The Kabul Shahi dynasties ruled the Kabul Valley and Gandhara (modern-day Pakistan and Afghanistan) from the decline of the Kushan Empire in the 3rd century to the early 9th century. The Shahis are generally split up into two eras: the Buddhist Shahis and the Hindu Shahis, with the change-over thought to have occurred sometime around 870. The kingdom was known as the Kabul Shahan or Ratbelshahan from 565-670, when the capitals were located in Kapisa and Kabul, and later Udabhandapura, also known as Hund for its new capital."
+  },
+  {
+    "id": "56fb2f268f12f319006302f2",
+    "question": "Who was the first writer to date the Middle Ages from 476?",
+    "reference_answer": "Bruni",
+    "context": "The most commonly given starting point for the Middle Ages is 476, first used by Bruni.[A] For Europe as a whole, 1500 is often considered to be the end of the Middle Ages, but there is no universally agreed upon end date. Depending on the context, events such as Christopher Columbus's first voyage to the Americas in 1492, the conquest of Constantinople by the Turks in 1453, or the Protestant Reformation in 1517 are sometimes used. English historians often use the Battle of Bosworth Field in 1485 to mark the end of the period. For Spain, dates commonly used are the death of King Ferdinand II in 1516, the death of Queen Isabella I of Castile in 1504, or the conquest of Granada in 1492. Historians from Romance-speaking countries tend to divide the Middle Ages into two parts: an earlier \"High\" and later \"Low\" period. English-speaking historians, following their German counterparts, generally subdivide the Middle Ages into three intervals: \"Early\", \"High\", and \"Late\". In the 19th century, the entire Middle Ages were often referred to as the \"Dark Ages\",[B] but with the adoption of these subdivisions, use of this term was restricted to the Early Middle Ages, at least among historians."
+  },
+  {
+    "id": "572825ad4b864d190016459c",
+    "question": "How old is the earliest annelid fossil?",
+    "reference_answer": "518 million years ago",
+    "context": "Since annelids are soft-bodied, their fossils are rare – mostly jaws and the mineralized tubes that some of the species secreted. Although some late Ediacaran fossils may represent annelids, the oldest known fossil that is identified with confidence comes from about 518 million years ago in the early Cambrian period. Fossils of most modern mobile polychaete groups appeared by the end of the Carboniferous, about 299 million years ago. Palaeontologists disagree about whether some body fossils from the mid Ordovician, about 472 to 461 million years ago, are the remains of oligochaetes, and the earliest indisputable fossils of the group appear in the Tertiary period, which began 65 million years ago."
+  }
+]

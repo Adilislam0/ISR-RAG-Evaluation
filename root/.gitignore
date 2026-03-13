@@ -1,0 +1,41 @@
+# Large model files
+*.bin
+*.safetensors
+offload/
+
+# SQuAD raw data (too large — 42MB)
+data/squad/raw/train-v2.0.json
+
+# Output CSVs with full generated answers (large)
+output/generated_answers.csv
+output/generated_answers_faithfulness.csv
+output/generated_answers_faithfulness_score.csv
+output/generated_answers_consistency.csv
+output/generated_answers_with_hallucination.csv
+output/merged_evaluation_results.csv
+output/OGS.csv
+output/final_optimized_prompts.csv
+output/optimized_prompts.csv
+
+# Keep summary outputs and figures
+!output/Evaluation_Summary_Table.csv
+!output/QA\ Consistency\ Classification.png
+!output/faithfulness_score_distribution.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+rag_env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# API keys
+hf_login.py
